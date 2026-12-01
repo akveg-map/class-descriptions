@@ -54,12 +54,13 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** This type represents an early stage of floodplain succession. Primary disturbances include flooding, insect pest infestations, and grazing from ungulates. Geomorphic surfaces that experience the most flooding through channelized flow, such as river bars, tend to undergo greater erosion than surfaces that primarily experience overbank flooding. Vegetation on river bars is adapted to frequent and intense flooding and erosion, supporting a unique assemblage of plant species. 
+**Dynamics Description:** This type represents an early stage of floodplain succession. Primary disturbances include flooding, insect pest infestations, and grazing from ungulates. Geomorphic surfaces that experience the most flooding through channelized flow, such as river bars, tend to undergo greater erosion than surfaces that primarily experience overbank flooding. Vegetation on river bars is adapted to frequent and intense flooding and erosion, supporting a unique assemblage of plant species.
+
 In areas further from the active channel, floodplains experience overbank flooding and accumulate sediment in a gradient from lower floodplains to upper floodplains and terraces. Lower floodplains are frequently flooded through both channelized and overbank flooding, resulting in coarser, better-drained soils. In contrast, upper floodplain positions and terraces experience less frequent flooding, leading to finer deposited sediments. Over time, as finer sediments promote permafrost aggradation, thicker surface organic layers insulate the soils, and the active-layer thickness reduces, the upper floodplains and terraces eventually become disconnected from overbank flooding. This shift leads, over centuries, to a transformation in vegetation communities, changing to balsam poplar or spruce forests and woodlands.
 
 ## Range
 
-**Range Description:** Occurring on active floodplains and along riparian corridors throughout the boreal and subboreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains and along riparian corridors throughout the boreal and sub-boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
