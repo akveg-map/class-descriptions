@@ -55,6 +55,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 ## Dynamics
 
 **Dynamics Description:** This type represents a late stage of floodplain succession where spruce stands replace balsam poplar forests. This type follows the Poplar (-White Spruce) Active Floodplain map class, when mature white spruce dominates the canopy. It precedes mixed spruce and black spruce forests and woodlands.
+
 The primary disturbance experienced by floodplain forest and woodlands is flooding caused by snowmelt, precipitation, ice or log jams, and glacial runoff. It experiences less frequent flooding as sediment deposition over time raises the terrace above the active flooding zone. Vegetation on river bars is adapted to frequent and intense flooding and erosion, supporting a unique assemblage of plant species. Geomorphic surfaces that experience the most flooding through channelized flow, such as river bars, tend to undergo greater erosion than surfaces that primarily experience overbank flooding. Lower floodplains are frequently flooded through both channelized and overbank flooding, resulting in coarser, better-drained soils. In contrast, upper floodplain positions and terraces experience less frequent flooding, leading to finer deposited sediments. Over time, as finer sediments promote permafrost aggradation, thicker surface organic layers insulate the soils, and the active-layer thickness reduces, the upper floodplains and terraces eventually become disconnected from overbank flooding.
 
 ## Range
