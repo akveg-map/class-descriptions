@@ -6,7 +6,7 @@
 
 **Code:** 214
 
-**Concept:** This [level] encompasses well-drained, forests indicated by *Populus balsamifera* ssp. *balsamifera* (boreal) or *Populus balsamifera* ssp. *trichocarpa* (sub-boreal) and *Picea glauca*, intermixed with tall and low deciduous shrubs (*Alnus* spp., *Salix* spp., *Shepherdia canadensis*) associated with active floodplains in the boreal and subboreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses well-drained, forests indicated by *Populus balsamifera* ssp. *balsamifera* (boreal) or *Populus balsamifera* ssp. *trichocarpa* (sub-boreal) and *Picea glauca*, intermixed with tall and low deciduous shrubs (*Alnus* spp., *Salix* spp., *Shepherdia canadensis*) associated with active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -55,6 +55,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 ## Dynamics
 
 **Dynamics Description:** This map class represents an important and rapid transitional stage of floodplain succession, where balsam poplar trees have overtopped willow-alder thickets and prickly rose (*Rosa acicularis*) and highbush cranberry (*Viburnum edule*) gradually replace them.  This type precedes the White Spruce Active Floodplain map class; as the poplars age and die off, mature white spruce replaces them and eventually dominate the canopy.
+
 The primary disturbance experienced by floodplain forest and woodlands is flooding caused by snowmelt, precipitation, ice or log jams, and glacial runoff. Vegetation on river bars is adapted to frequent and intense flooding and erosion, supporting a unique assemblage of plant species. Geomorphic surfaces that experience the most flooding through channelized flow, such as river bars, tend to undergo greater erosion than surfaces that primarily experience overbank flooding. Lower floodplains are frequently flooded through both channelized and overbank flooding, resulting in coarser, better-drained soils. In contrast, upper floodplain positions and terraces experience less frequent flooding, leading to finer deposited sediments. Over time, as finer sediments promote permafrost aggradation, thicker surface organic layers insulate the soils, and the active-layer thickness reduces, the upper floodplains and terraces eventually become disconnected from overbank flooding. This shift leads, over centuries, to a transformation in vegetation communities, changing to balsam poplar or spruce forests and woodlands.
 
 ## Range
@@ -102,4 +103,5 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 ## References
 
 Jorgensen, T. and D. Meidinger. 2015. The Alaska Yukon Region of the Circumboreal Vegetation map (CBVM). CAFF Strategies Series Report. Conservation of Arctic Flora and Fauna, Akureyri, Iceland. ISBN: 978-9935-431-48-6
+
 Viereck, L.A. 1989. Floodplain succession and vegetation classification in interior Alaska. pp. 197-203. In: Ferguson, D.E., P. Morgan, and F.D. Johnson. (comps.). Proceedings--land classifications based on vegetation: applications for resource management; 1987 November 17-19; Moscow, ID. Gen. Tech. Rep. INT-257. U.S. Forest Service, Intermountain Research Station, Ogden, UT.
