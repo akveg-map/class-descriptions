@@ -94,10 +94,12 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 **Date:** 2026-12-01
 
-**Last Revised by:** *Enter the name (First Middle Initial Last) of the latest revision author(s).*
+**Last Revised by:** 
 
-**Date:** *Enter the date (yyyy-mm-dd) of the revision.*
+**Date:** 
 
 ## References
 
-*Enter any references using ESA style.*
+Jorgensen, T. and D. Meidinger. 2015. The Alaska Yukon Region of the Circumboreal Vegetation map (CBVM). CAFF Strategies Series Report. Conservation of Arctic Flora and Fauna, Akureyri, Iceland. ISBN: 978-9935-431-48-6
+
+Jorgenson, M. T., J. E. Roth, P. F. Loomis, E. R. Pullman, T. C. Cater, and others. 2008. An Ecological Land Survey for Landcover Mapping of Wrangell-St. Elias National Park and Preserve. Natural Resource Program Center, National Park Service, Fort Collins, CO. Natural Resources Technical Report NPS/WRST/NRTR-2008/094, 265 p.
