@@ -6,7 +6,7 @@
 
 **Code:** 214
 
-**Concept:** This [level] encompasses well-drained, forests indicated by *Populus balsamifera* ssp. *balsamifera* (boreal) or *Populus balsamifera* ssp. *trichocarpa* (sub-boreal) and *Picea glauca*, intermixed with tall and low deciduous shrubs (*Alnus* spp., *Salix* spp., *Shepherdia canadensis*) associated with active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses well-drained, forests indicated by cottonwood (*Populus balsamifera*) and white spruce (*Picea glauca*), intermixed with tall and low deciduous shrubs occurring on active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -60,7 +60,7 @@ The primary disturbance experienced by floodplain forest and woodlands is floodi
 
 ## Range
 
-**Range Description:** Occurring on active floodplains and riparian corridors throughout the boreal and sub-boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains and riparian corridors throughout the boreal and sub-boreal regions of interior Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
