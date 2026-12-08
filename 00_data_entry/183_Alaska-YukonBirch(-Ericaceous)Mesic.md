@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by low and dwarf broad-leaved deciduous and ericaceous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs and graminoids. Moss and lichen cover and occupy much of the ground.
+**Structural Description:** This [level] is characterized by low and dwarf, broad-leaved deciduous and ericaceous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs and graminoids. Moss and lichen cover and occupy much of the ground.
 
 **Structural Class:** low shrub; dwarf shrub
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring in montane, subalpine, and alpine settings throughout the boreal and subboreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on upland and alpine settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Common
 
@@ -90,13 +90,13 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 **Map Version**: 3.0
 
-**Described By:** T. V. Boucher
-
-**Date:** 2016-01-19
-
-**Last Revised by:** Rhiannon C. Glover, Lindsey A. Flagstad
+**Described By:** Rhiannon C. Glover, Lindsey A. Flagstad
 
 **Date:** 2026-11-30
+
+**Last Revised by:** 
+
+**Date:** 
 
 ## References
 

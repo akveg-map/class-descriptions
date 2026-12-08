@@ -60,7 +60,7 @@ Mean fire return intervals are longer for wet and boggy black spruce communities
 
 ## Range
 
-**Range Description:** Occurring in lowland settings throughout the boreal and sub-boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowland settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Common
 

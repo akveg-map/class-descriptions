@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by open to closed canopies of quaking aspen (*Populus tremuloides*). *Betula neoalaskana*, *Populus balsamifera* ssp. *balsamifera* (boreal), and *Populus balsamifera* ssp. *trichocarpa* (sub-boreal) are common associates, but do not assume dominance. Spruce saplings may be present in older stands and signal the beginning of the transition to spruce woodlands. A high diversity of shrubs are present; highly constant species are *Salix bebbiana*, *Rosa acicularis*, *Viburnum edule*, *Linnaea borealis*, and *Shepherdia canadensis*. Ericaceous low and dwarf shrubs such as *Arctostaphylos uva-ursi* and *Vaccinium vitis-idaea* are common in the lower strata. Ruderal and pioneering forbs are important indicators of this type including *Calamagrostis canadensis*, *Calamagrostis purpurascens*, *Equisetum arvense*, *Chamerion angustifolium*, *Pulsatilla nuttalliana*, and *Galium boreale*. Where present, mosses grow at the bases of tree trunks and in scattered patches on the forest floor, *Polytrichum* spp. and *Ceratodon purpureus* are most common and indicative of this class.
+**Floristics Description:** This [level] is indicated and dominated by open to closed canopies of *Populus tremuloides*; *Betula neoalaskana*, *Populus balsamifera* ssp. *balsamifera* (boreal), and *Populus balsamifera* ssp. *trichocarpa* (sub-boreal) are common associates, but do not assume dominance. Spruce saplings may be present in older stands and signal the beginning of the transition to spruce woodlands. A high diversity of shrubs are present; highly constant species are *Salix bebbiana*, *Rosa acicularis*, *Viburnum edule*, *Linnaea borealis*, and *Shepherdia canadensis*. Ericaceous low and dwarf shrubs such as *Arctostaphylos uva-ursi* and *Vaccinium vitis-idaea* are common in the lower strata. Ruderal and pioneering forbs are important indicators of this type including *Calamagrostis canadensis*, *Calamagrostis purpurascens*, *Equisetum arvense*, *Chamerion angustifolium*, *Pulsatilla nuttalliana*, and *Galium boreale*. Where present, mosses grow at the bases of tree trunks and in scattered patches on the forest floor, *Polytrichum* spp. and *Ceratodon purpureus* are most common and indicative of this class.
 
 [diagnostic_plot]
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on lowlands and recently burned areas throughout the boreal and subboreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowlands and recently burned areas throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
@@ -92,7 +92,7 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 **Described By:** Rhiannon C. Glover, Lindsey A. Flagstad
 
-**Date:** *Enter the date (yyyy-mm-dd) of the original description.*
+**Date:** 2026-12-07
 
 **Last Revised by:** *Enter the name (First Middle Initial Last) of the latest revision author(s).*
 
@@ -100,4 +100,4 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 ## References
 
-*Enter any references using ESA style.*
+Foote, M.J. 1983. Classification, description, and dynamics of plant communities after fire in the taiga of interior Alaska. Res. Pap. PNW-307. Portland, OR: U.S. Forest Service, Pacific Northwest Forest and Range Experiment Station. 108 p.

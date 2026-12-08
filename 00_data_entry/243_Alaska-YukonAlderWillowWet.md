@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring in lowland and riparian settings throughout the boreal and subboreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowland and riparian settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
@@ -92,7 +92,7 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 **Described By:** Rhiannon C. Glover; Lindsey A. Flagstad
 
-**Date:** *Enter the date (yyyy-mm-dd) of the original description.*
+**Date:** 2026-12-07
 
 **Last Revised by:** *Enter the name (First Middle Initial Last) of the latest revision author(s).*
 

@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring in lowland settings throughout the boreal and sub-boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowland settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
@@ -90,17 +90,20 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 **Map Version**: 3.0
 
-**Described By:** K. Baldwin and CNVC Technical Committee
-
-**Date:** 2025-06-10
-
-**Last Revised by:** Rhiannon C. Glover, Lindsey A. Flagstad
+**Described By:** Rhiannon C. Glover, Lindsey A. Flagstad
 
 **Date:** 2026-11-30
+
+**Last Revised by:** 
+
+**Date:** 
 
 ## References
 
 Jorgensen, T. and D. Meidinger. 2015. The Alaska Yukon Region of the Circumboreal Vegetation map (CBVM). CAFF Strategies Series Report. Conservation of Arctic Flora and Fauna, Akureyri, Iceland. ISBN: 978-9935-431-48-6
+
 Fryer, Janet L. 2014. Fire regimes of Alaskan black spruce communities. In: Fire Effects Information System, [Online]. U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Fire Sciences Laboratory (Producer). Available: www.fs.usda.gov/database/feis/fire_regimes/AK_black_spruce/all.html [2026, October 20].
+
 Fauria, Marc Macias; Johnson, Edward A. 2006. Large-scale climatic patterns control large lightning fire occurrence in Canada and Alaska forest regions. Journal of Geophysical Research. 111(G4): G04008. doi:10.1029/2006JG000181. [85427]
+
 Heinrich, C., Stewart, A.K., and Hubbard, T.D., 2014, Dendrogeomorphic evidence of frequent mass wasting from reaction wood in black spruce, Northway Jct., Alaskan interior: Geological Society of America, Abstracts with Programs v. 46, no. 6, p. 510.

@@ -60,7 +60,7 @@ The primary disturbance experienced by floodplain forest and woodlands is floodi
 
 ## Range
 
-**Range Description:** Occurring on active floodplains throughout the boreal and sub-boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
@@ -92,13 +92,13 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 **Map Version**: 3.0
 
-**Described By:** T. V. Boucher, Western Ecology Group and Alaska Natural Heritage Program
-
-**Date:** 2016-01-19
-
-**Last Revised by:** Rhiannon C. Glover, Lindsey A. Flagstad
+**Described By:** Rhiannon C. Glover, Lindsey A. Flagstad
 
 **Date:** 2026-11-30
+
+**Last Revised by:** 
+
+**Date:** 
 
 ## References
 

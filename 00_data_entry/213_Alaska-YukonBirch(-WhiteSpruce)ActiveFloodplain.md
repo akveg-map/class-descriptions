@@ -60,7 +60,7 @@ In areas further from the active channel, floodplains experience overbank floodi
 
 ## Range
 
-**Range Description:** Occurring on active floodplains and riparian corridors throughout the boreal and sub-boreal regions of interior Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains and riparian corridors throughout the Central, Southern, and Northern boreal regions of interior Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 

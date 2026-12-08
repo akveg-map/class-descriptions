@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by *Populus balsamifera* ssp. *balsamifera* in the boreal and *Populus balsamifera* ssp. *trichocarpa* in the sub-boreal transition zone; *Picea glauca* is a common associate and over time may co-dominate. *Populus balsamifera* is a strong indicator of active floodplains, even in communities where it is present in low abundance. Highly constant shrubs that dominate the understory of this type include *Alnus incana* ssp. *tenuifolia*, *Alnus alnobetula* ssp. *fruticosa*, *Salix alaxensis*, *Salix arbusculoides*, *Rosa acicularis*, *Viburnum edule*, and *Shepherdia canadensis*. *Oplopanax horridus* is common in the subboreal transition zone. *Calamagrostis canadensis*, *Chamaenerion angustifolium*, and *Equisetum arvense* dominate the herbaceous understory, along with scattered forbs such as *Eurybia sibirica*, *Hedysarum americanum*, and *Mertensia paniculata*.  Ground cover is dominated by feathermosses such as *Hylocomium splendens*, *Sanionia uncinata*, and *Rhytidiadelphus triquetrus*; absolute cover varies depending on the stability and age of a site.
+**Floristics Description:** This [level] is indicated by *Populus balsamifera* ssp. *balsamifera* in the central boreal and *Populus balsamifera* ssp. *trichocarpa* in the southern boreal or sub-boreal transition zone; *Picea glauca* is a common associate and over time may co-dominate. *Populus balsamifera* is a strong indicator of active floodplains, even in communities where it is present in low abundance. Highly constant shrubs that dominate the understory of this type include *Alnus incana* ssp. *tenuifolia*, *Alnus alnobetula* ssp. *fruticosa*, *Salix alaxensis*, *Salix arbusculoides*, *Rosa acicularis*, *Viburnum edule*, and *Shepherdia canadensis*. *Oplopanax horridus* is common in the subboreal transition zone. *Calamagrostis canadensis*, *Chamaenerion angustifolium*, and *Equisetum arvense* dominate the herbaceous understory, along with scattered forbs such as *Eurybia sibirica*, *Hedysarum americanum*, and *Mertensia paniculata*.  Ground cover is dominated by feathermosses such as *Hylocomium splendens*, *Sanionia uncinata*, and *Rhytidiadelphus triquetrus*; absolute cover varies depending on the stability and age of a site.
 
 [diagnostic_plot]
 
@@ -60,7 +60,7 @@ The primary disturbance experienced by floodplain forest and woodlands is floodi
 
 ## Range
 
-**Range Description:** Occurring on active floodplains and riparian corridors throughout the boreal and sub-boreal regions of interior Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains and riparian corridors throughout the Central, Southern, and Northern boreal regions of interior Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
@@ -92,13 +92,13 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 **Map Version**: 3.0
 
-**Described By:** T. V. Boucher, Western Ecology Group and Alaska Natural Heritage Program
-
-**Date:** 2016-01-19
-
-**Last Revised by:** Rhiannon C. Glover, Lindsey A. Flagstad
+**Described By:** Rhiannon C. Glover, Lindsey A. Flagstad
 
 **Date:** 2026-11-30
+
+**Last Revised by:** 
+
+**Date:** 
 
 ## References
 
