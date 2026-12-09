@@ -1,6 +1,6 @@
 ## Overview
 
-**Unit Name:** Alaska-Yukon Birch (-Ericaceous) Mesic
+**Unit Name:** Alaska-Yukon Birch (- Ericaceous) Mesic
 
 **Level:** Map Class
 
