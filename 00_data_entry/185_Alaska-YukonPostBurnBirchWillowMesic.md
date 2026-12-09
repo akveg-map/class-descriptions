@@ -1,12 +1,12 @@
 ## Overview
 
-**Unit Name:** Alaska-Yukon Post-burn Birch-Willow Mesic
+**Unit Name:** Alaska-Yukon Post-burn Birch - Willow Mesic
 
 **Level:** Map Class
 
 **Code:** 185
 
-**Concept:** This [level] encompasses recently burned, mesic to moist low shrublands indicated by dwarf birch (*Betula* spp.) and willow species (*Salix* spp.) and associated with a variety of topographies in the boreal and subboreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses recently burned, mesic to moist low shrublands indicated by dwarf birch (*Betula* spp.) and willow species (*Salix* spp.) and associated with a variety of topographies in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
