@@ -90,7 +90,7 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 ## Metadata
 
-**Map Version**: 3.0
+**Map Version**: v2.1.2
 
 **Described By:** Rhiannon C. Glover, Lindsey A. Flagstad
 
@@ -102,4 +102,4 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 ## References
 
-*Enter any references using ESA style.*
+

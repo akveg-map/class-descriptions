@@ -91,15 +91,15 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 ## Metadata
 
-**Map Version**: 3.0
+**Map Version**: v2.1.2
 
-**Described By:** D. Faber-Langendoen, P.J. McIntyre, T. Jorgenson, M.K. Raynolds, L. Saperstein, B. Schulz, A. Wells
-
-**Date:** *Enter the date (yyyy-mm-dd) of the original description.*
-
-**Last Revised by:** Rhiannon C. Glover, Lindsey Flagstad
+**Described By:** Rhiannon C. Glover, Lindsey Flagstad
 
 **Date:** 2026-11-02
+
+**Last Revised by:** 
+
+**Date:** 
 
 ## References
 

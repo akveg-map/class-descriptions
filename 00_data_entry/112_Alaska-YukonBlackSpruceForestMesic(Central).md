@@ -88,15 +88,15 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 
 ## Metadata
 
-**Map Version**: 3.0
+**Map Version**: v2.1.2
 
-**Described By:** T. Boucher, K. Boggs, M. Reid, Alliance Screening Work Group 2011
-
-**Date:** 2016-01-19
-
-**Last Revised by:** Rhiannon C. Glover, Lindsey A. Flagstad
+**Described By:** Rhiannon C. Glover, Lindsey A. Flagstad
 
 **Date:** 2026-11-30
+
+**Last Revised by:** 
+
+**Date:** 
 
 ## References
 
