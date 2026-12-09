@@ -101,3 +101,5 @@ Table 3. Mean and range for quantitative environmental characteristics for [unit
 ## References
 
 Howenstein, R.E., D.F. Murray and W.S. Armbruster. 1985. Vegetation Ecology of South-facing Bluffs in Subarctic Interior Alaska. Proceedings of the 1985 Arctic Sicence Conference, September 27-29, University of Alaska -Fairbanks. Pg. 167.
+
+Boggs, K., L. Flagstad, T. Boucher, M. Carlson, A. Steer, B. Bernard, M. Aisu, P. Lema, B. Heitz, and T. Kuo. 2019. Alaska ecosystems of conservation concern: biophysical settings and plant associations. Report prepared by the Alaska Center for Conservation Science, University of Alaska, Anchorage for the Alaska Department of Fish and Game. 300 pp.
