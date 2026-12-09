@@ -6,7 +6,7 @@
 
 **Code:** 183
 
-**Concept:** This [level] encompasses low and dwarf shrublands indicated by *Betula glandulosa* and *Betula nana* and a lower stratum of ericaceous shrubs associated with mesic, well-drained montane to alpine landscapes in the boreal and sub-boreal regions Alaska and Yukon.
+**Concept:** This [level] encompasses low and dwarf shrublands indicated by *Betula glandulosa* and *Betula nana* and a lower stratum of ericaceous shrubs associated with mesic, well-drained montane to alpine landscapes in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
