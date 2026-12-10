@@ -6,7 +6,7 @@
 
 **Code:** 116
 
-**Concept:** This [level] encompasses mesic to moist forests indicated by open to closed canopies of *Betula neoalaskana* developing over recently burned sites in the boreal region of central interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic to moist forests indicated by open to closed canopies of *Betula neoalaskana*. The type occurs in burned areas of the boreal region of central interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open to closed canopy of broad-leaved deciduous trees and tall shrubs. Herbaceous species such as forbs, graminoids, and spore-bearing plants dominate the lower strata. Ground cover is dominated by litter and mosses, whereas lichen cover is sparse.
+**Structural Description:** This [level] is characterized by an open to closed canopy of broadleaf deciduous trees and tall shrubs. As this is a post-fire type, charred standing dead and downed wood is common. Herbaceous species such as forbs, graminoids, and spore-bearing plants dominate the lower strata. Groundcover is dominated by litter and mosses, whereas lichen cover is sparse.
 
 **Structural Class:** broadleaf forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by open to closed canopies of *Betula neoalaskana*; *Picea* spp. and *Populus tremuloides* are occasional associates. The understory is dominated by tall and low deciduous shrubs such as *Alnus alnobetula* ssp. *fruticosa*, *Rosa acicularis*, *Salix bebbiana*, *Salix pulchra* (wetter sites), and *Ribes triste*. Low to dwarf ericaceous shrubs such as *Vaccinium vitis-idaea* and *Rhododendron groenlandicum* are common in the lower strata. Intense burns may result in a more floristically diverse assemblage of forbs to be present, whereas less intense burns have a faster rate of shrub recovery and out compete pioneer forbs. Highly constant herbs include *Calamagrostis canadensis*, *Equisetum arvense*, *Chamaenerion angustifolium*, *Cornus canadensis*, and *Mertensia paniculata* present in low to moderate abundance. Characteristic and indicative moss species include *Polytrichum juniperinum* and *Ceratodon purpureus*. Lichens of the *Peltigera* genera are common in older stands.
+**Floristics Description:** This [level] is indicated by open to closed canopies of *Betula neoalaskana*; species of *Picea* and *Populus tremuloides* are occasional associates. The understory is dominated by tall and low deciduous shrubs such as *Alnus alnobetula* ssp. *fruticosa*, *Rosa acicularis*, *Salix bebbiana*, *Salix pulchra* (wetter sites), and *Ribes triste*. Low to dwarf ericaceous shrubs such as *Vaccinium vitis-idaea* and *Rhododendron groenlandicum* are common in the lower strata. Intense burns may result in a more floristically diverse assemblage of forbs, whereas less intense burns are characterized by a faster rate of shrub recovery and thus, lower forb diveristy. Highly constant herbs typically present in low to moderate abundance include *Calamagrostis canadensis*, *Equisetum arvense*, *Chamaenerion angustifolium*, *Cornus canadensis*, and *Mertensia paniculata*. Moss species with high cover and constancy include *Polytrichum juniperinum* and *Ceratodon purpureus*. Lichens of the *Peltigera* genera are common in older stands.
 
 [diagnostic_plot]
 
@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** This type represents an early successional stage of landscapes recovering from wildfires and often follows fire in spruce or mixed forests and woodlands; charred snags are common. Large scale disturbances of this class include fire, mass wasting, and insect pest infestations; smaller-scale disturbances include burrowing and grazing by small mammals and ungulates. Leaf-mining sawflies and defoliating caterpillars may cause defoliation and branch die back, and mortality in rare cases of severe and sustained infestation. The abundance of preferred browse species such as willow and dwarf birch attracts ungulates, and dense brush provides high cover from predators for small mammals.
+**Dynamics Description:** This type represents an early successional stage of landscapes recovering from wildland fire and often follows fire in spruce or mixed forests and woodlands. Large scale disturbances of this class include fire, mass wasting, and insect pest infestations; smaller-scale disturbances include burrowing and grazing by small mammals and ungulates. Leaf-mining sawflies and defoliating caterpillars may cause defoliation and branch die back, leading to mortality in rare cases of severe and sustained infestation. The abundance of preferred browse species such as willow and dwarf birch attracts ungulates, and dense brush provides high cover from predators for small mammals.
 
 ## Range
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This class establishes a variety of topographies including valley bottoms, toeslopes, sideslopes, and drainageways. Sites are well drained or moderately well drained depending on parent substrates and landscape position. Soil profiles typically feature a thin organic horizon over loamy silts or sands that range from acidic to circumacidic and have low conductivity. A thick layer of litter is often present intermixed with charred materials. Permafrost is discontinuous in this region and often present in stands of this type, though less frequently at higher elevations.
+**Environment Description**: This type is associated with a variety of topographies including valley bottoms, toeslopes, sideslopes, and drainageways. Sites are well drained or moderately well drained depending on parent material and landscape position. Soil profiles typically feature a thin organic horizon over loamy silts or sands that range from acidic to circumacidic and have low conductivity. A thick layer of litter intermixed with charred materials is often present. While permafrost is discontinuous in this region, it often underlies lower elevation stands.
 
 **Physiography:** [physiography_text]
 
