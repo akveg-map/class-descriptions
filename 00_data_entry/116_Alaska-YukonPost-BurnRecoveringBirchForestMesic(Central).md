@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on burned areas in upland settings throughout the Central boreal region of Alaska and the Yukon Territories.
+**Range Description:** Occurring on burned areas in upland settings throughout the central boreal region of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
