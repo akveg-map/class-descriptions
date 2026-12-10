@@ -6,7 +6,7 @@
 
 **Code:** 213
 
-**Concept:** This [level] encompasses well-drained, forests and woodlands indicated by birch trees (*Betula neoalaskana* or *Betula kenaica*) and white spruce (*Picea glauca*), intermixed with tall and low deciduous shrubs occurring on active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses well-drained, forests and woodlands indicated by *Betula neoalaskana* or *Betula kenaica* and *Picea glauca*, intermixed with tall and low deciduous shrubs occurring on active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -60,7 +60,7 @@ In areas further from the active channel, floodplains experience overbank floodi
 
 ## Range
 
-**Range Description:** Occurring on active floodplains and riparian corridors throughout the Central, Southern, and Northern boreal regions of interior Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains and riparian corridors throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
