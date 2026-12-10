@@ -58,13 +58,13 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on floodplains and riverine settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on floodplains and riverine settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
 ## Environment
 
-**Environment Description**: This [level] occurs as small patches on flat areas of inactive or abandoned floodplain channels on fluvial deposits. It establishes on very poorly to moderately well drained loamy mineral soils and overlain by a thin to moderately thick organic horizon. Soils range from circumneutral to acidic and conductivity is low. Organic horizons buried during flooding events are commonly present in the soil profile between layers of riverine silts and sands. Permafrost is commonly present in the Central and Northern boreal regions and may be present below 1 m in the Southern boreal.
+**Environment Description**: This [level] occurs as small patches on flat areas of inactive or abandoned floodplain channels on fluvial deposits. It establishes on very poorly to moderately well drained loamy mineral soils and overlain by a thin to moderately thick organic horizon. Soils range from circumneutral to acidic and conductivity is low. Organic horizons buried during flooding events are commonly present in the soil profile between layers of riverine silts and sands. Permafrost is commonly present in the central and northern boreal regions and may be present below 1 m in the southern boreal.
 
 **Physiography:** [physiography_text]
 
