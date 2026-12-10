@@ -6,7 +6,7 @@
 
 **Code:** 116
 
-**Concept:** This [level] encompasses mesic to moist forests indicated by open to closed canopies of Alaska paper birch (*Betula neoalaskana*) developing over recently burned sites in the boreal region of central interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic to moist forests indicated by open to closed canopies of *Betula neoalaskana* developing over recently burned sites in the boreal region of central interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
