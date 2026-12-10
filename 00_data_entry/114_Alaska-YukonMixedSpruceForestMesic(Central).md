@@ -6,7 +6,7 @@
 
 **Code:** 114
 
-**Concept:** This [level] encompasses mesic to moist forests indicated by canopies dominated by *Picea glauca* and *Picea mariana* associated with lowland settings in the boreal region of central interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic to moist forests indicated by canopies dominated by *Picea glauca* and *Picea mariana*. The type is associated with lowland settings in the boreal region of central interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open or closed canopy of coniferous trees interspersed with tall, broad-leaved deciduous shrubs and ericaceous shrubs. Herbaceous species contribute little to the understory cover which is dominated by tall and low shrubs. Ground cover is dominated by feathermosses and fruticose lichens.
+**Structural Description:** This [level] is characterized by an open to closed canopy of needleleaf evergreen trees interspersed with tall, broadleaf deciduous shrubs and low and dwarf ericaceous shrubs. Groundcover is dominated by feathermosses and fruticose lichens. Herbaceous species contribute little to the understory cover.
 
 **Structural Class:** needleleaf forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and codominated by *Picea glauca* and *Picea mariana*. The understory is dominated by tall broad-leaved deciduous shrubs such as *Alnus alnobetula* ssp. *fruticosa*, *Rosa acicularis* and *Salix* spp. and ericaceous shrubs including *Rhododendron groenlandicum*, *Vaccinium uliginsoum*, *Vaccinium vitis-idaea*, *Arctous rubra* and *Empetrum nigrum*. The herbaceous layer is sparse and species-poor, *Calamagrostis canadensis*, *Carex biglowii*, *Equisetum pratense*, and *Geocaulon lividum* are the most common and abundant. Ground cover is dominated by feathermosses such as *Hylocomium splendens* and *Pleurozium schreberii* and lichens of the *Cladonia* and *Peltigera* genera.
+**Floristics Description:** This [level] is indicated and codominated by *Picea glauca* and *Picea mariana*. The understory is dominated by tall broadleaf deciduous shrubs such as *Alnus alnobetula* ssp. *fruticosa*, *Rosa acicularis* and *Salix* spp. and low and dwarf ericaceous shrubs including *Rhododendron groenlandicum*, *Vaccinium uliginsoum*, *Vaccinium vitis-idaea*, *Arctous rubra*, and *Empetrum nigrum*. Groundcover is dominated by feathermosses such as *Hylocomium splendens* and *Pleurozium schreberii* and lichens in the *Cladonia* and *Peltigera* genera. The herbaceous layer is sparse and species-poor where *Calamagrostis canadensis*, *Carex biglowii*, *Equisetum pratense*, and *Geocaulon lividum* are the most common species. 
 
 [diagnostic_plot]
 
@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** This type is a stable, late stage of forest succession following mixed spruce-deciduous forests or woodlands. Large-scale disturbances include fire, mass wasting, and infestations by insect pests, particularly spruce bark beetles. Summer lightning strikes are responsible for the ignition of most fires in boreal forest communities in Alaska. The scale and size of these fires have increased since the 1970s, likely due to regional warming and loss of permafrost associated with global climate change. Mass wasting events in this class are most associated with landslides, avalanches, and bank erosion on streams and rivers. Spruce bark beetles are a particular threat to spruce stands throughout interior Alaska. Beetle larvae feed on the phloem of spruce trees and can result in extensive tree mortality that in turn, fuel wildland fire.
+**Dynamics Description:** This type is a stable, late seral stage that follows mixed coniferous-deciduous forests or woodlands. Large-scale disturbances include wildland fire, mass wasting, and infestations by insect pests, particularly spruce bark beetles. Summer lightning strikes are responsible for the ignition of most fires in boreal Alaska. The severity and extent of these fires have increased since the 1970s, likely due to regional warming and loss of permafrost associated with global climate change. Mass wasting events are most associated with landslides, avalanches, and bank erosion on streams and rivers. Spruce bark beetles (*Dendroctonus rufipennis*) are a particular threat to spruce stands throughout interior Alaska. Beetle larvae feed on the phloem of spruce trees and can result in extensive tree mortality that in turn, fuel wildland fire.
 
 ## Range
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type occurs on upland and lowland landforms such as valley bottoms, sideslopes, and rounded ridges. Sites are moderately well drained to excessively well-drained; the primary source of hydrologic input in direct precipitation and snowmelt. Soils typically have a thin to moderately thick organic horizon over loamy, sandy, or rubbly substrates. They range from acidic to circumneutral and have low electric conductivity. Permafrost is discontinuous in this region and commonly present in this class. 
+**Environment Description**: This type occurs in upland and lowland settings such as valley bottoms, sideslopes, and rounded ridges. Sites are moderately well drained to excessively well drained; the primary sources of water are direct precipitation and snowmelt. Soils typically have a thin to moderately thick organic horizon over loamy, sandy, or rubbly substrates. They range from acidic to circumneutral and have low electric conductivity. While permafrost is discontinuous in the central boreal region, it commonly underlies this type. 
 
 **Physiography:** [physiography_text]
 
