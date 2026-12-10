@@ -6,7 +6,7 @@
 
 **Code:** 244
 
-**Concept:** This [level] encompasses recently burned, wet low shrublands indicated by dwarf birch (*Betula* spp.) and willow species (*Salix* spp.) and associated with a variety of topographies in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses recently burned, wet low shrublands indicated by *Betula* and *Salix* species and associated with a variety of topographies in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** : Occurring in burned areas throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** : Occurring in burned areas throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
