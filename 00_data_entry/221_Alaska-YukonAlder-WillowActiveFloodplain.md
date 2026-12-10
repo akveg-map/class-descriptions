@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by open to closed stands of tall or low broad-leaved deciduous shrubs. The herbaceous understory is a sparse assemblage of forbs, graminoids, spore-bearing plants, and mosses. Trees are absent and the lichen cover is variable.
+**Structural Description:** This [level] is characterized by open to closed stands of tall or low broadleaf deciduous shrubs. The herbaceous understory is a sparse assemblage of forbs, graminoids, spore-bearing plants, and mosses. Trees are absent and the lichen cover low or absent.
 
 **Structural Class:** tall shrub
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by an open to closed canopy of tall or low alder and willow shrubs. The most constant species are *Alnus alnobetula* ssp. *fruticosa*, *Alnus incana* ssp. *tenuifolia*, *Salix alaxensis*, *Salix richardsonii*, and *Salix arbusculoides*. Common associates present in low abundance include *Populus balsamifera*, *Viburnum edule*, *Rosa acicularis*, and *Oplopanax horridus* (sub-boreal). The herbaceous understory is sparse in closed stands and increases in diversity and abundance in open stands. *Calamagrostis canadensis* and *Equisetum arvense* are dominant, often with ferns such as *Dryopteris dilatata* and *Matteuccia struthiopteris*. Hydrophytic sedges such as *Carex aquatilis* and *Carex utriculata* are commonly present in stands with permanently saturated or poorly drained soils. Forbs are typically sparse or scattered; commonly present species include *Lysimachia europaea*, *Arctous rubra*, *Rubus arcticus*, and *Chamerion angustifolium*. Characteristic mosses include *Climacium dendroides*, *Hylocomium splendens*, and *Pleurozium schreberii*.
+**Floristics Description:** This [level] is indicated and dominated by an open to closed canopy of tall or low alder and willow shrubs. The most constant species are *Alnus alnobetula* ssp. *fruticosa*, *Alnus incana* ssp. *tenuifolia*, *Salix alaxensis*, *Salix richardsonii*, and *Salix arbusculoides*. Common associates present in low abundance include *Populus balsamifera*, *Viburnum edule*, *Rosa acicularis*, and *Oplopanax horridus* (sub-boreal). The herbaceous understory is sparse in closed stands and increases in diversity and abundance in open stands. *Calamagrostis canadensis* and *Equisetum arvense* are dominant, often with ferns such as *Dryopteris dilatata* and *Matteuccia struthiopteris*. Hydrophytic sedges such as *Carex aquatilis* and *Carex utriculata* are commonly present in stands with permanently saturated or poorly drained soils. Forbs are typically sparse or scattered; commonly present species include *Lysimachia europaea*, *Arctous rubra*, *Rubus arcticus*, and *Chamerion angustifolium*. Characteristic mosses that dominate the groundcover include *Climacium dendroides*, *Hylocomium splendens*, and *Pleurozium schreberii*.
 
 [diagnostic_plot]
 
