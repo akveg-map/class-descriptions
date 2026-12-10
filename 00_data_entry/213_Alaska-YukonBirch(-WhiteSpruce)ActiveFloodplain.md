@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open to closed canopy of broad-leaved deciduous and coniferous trees. The understory is dominated by tall and low deciduous shrubs. Graminoids and spore-bearing plants dominate the herbaceous understory, with relatively minor contributions from forbs. Feathermosses are abundant and dominate the ground cover.
+**Structural Description:** This [level] is characterized by an open to closed canopy of broadleaf deciduous and coniferous trees. The understory is dominated by tall and low deciduous shrubs. Graminoids and spore-bearing plants dominate the herbaceous understory, with relatively minor contributions from forbs. Feathermosses are abundant and dominate the groundcover with low contributions from lichens.
 
 **Structural Class:** mixed forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by *Betula neoalaskana* or *Betula kenaica* (sub-boreal) and tall, deciduous shrubs; young *Picea glauca* or *Populus balsamifera* are common associates that may co-dominate in older stands. *Populus balsamifera* is a strong indicator of active floodplains even in communities where it is present in low abundance. Highly constant shrubs that dominate the understory of this type include *Alnus incana* ssp. *tenuifolia*, *Alnus alnobetula* ssp. *fruticosa*, *Salix alaxensis*, *Salix barclayii*, *Rosa acicularis*, *Viburnum edule*, and *Oplopanax horridus* (sub-boreal). *Calamagrostis canadensis*, *Equisetum arvense*, and ferns dominate the herbaceous understory, along with scattered forbs such as *Eurybia sibiricus*, *Arctostaphylos rubra*, and *Mertensia paniculata*.  Ground cover is dominated by feathermosses such as *Hylocomium splendens*, *Sanionia uncinata*, and *Rhytidiadelphus triquetrus*; foliose lichens of the *Peltigera* and *Lobaria* genera may occur in low abundance. Nonvascular cover varies depending on the stability and age of a site.
+**Floristics Description:** This [level] is indicated and dominated by *Betula neoalaskana* or *Betula kenaica* (sub-boreal) and tall, deciduous shrubs; young *Picea glauca* or *Populus balsamifera* are common associates that may co-dominate in older stands. *Populus balsamifera* is a strong indicator of active floodplains even in communities where it is present in low abundance. Highly constant shrubs that dominate the understory of this type include *Alnus incana* ssp. *tenuifolia*, *Alnus alnobetula* ssp. *fruticosa*, *Salix alaxensis*, *Salix barclayii*, *Rosa acicularis*, *Viburnum edule*, and *Oplopanax horridus* (sub-boreal). *Calamagrostis canadensis*, *Equisetum arvense*, and ferns dominate the herbaceous understory, along with scattered forbs such as *Eurybia sibiricus*, *Arctostaphylos rubra*, and *Mertensia paniculata*.  Groundcover is dominated by feathermosses such as *Hylocomium splendens*, *Sanionia uncinata*, and *Rhytidiadelphus triquetrus*; foliose lichens of the *Peltigera* and *Lobaria* genera may occur in low abundance. Nonvascular abundance varies depending on the stability and age of a site.
 
 [diagnostic_plot]
 
