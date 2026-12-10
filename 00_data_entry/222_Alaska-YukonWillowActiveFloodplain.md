@@ -6,7 +6,7 @@
 
 **Code:** 221
 
-**Concept:** This [level] encompasses well-drained, low to tall shrublands indicated by open to closed canopies of willows (*Salix alaxensis*, *Salix arbusculoides*, *Salix pulchra*, *Salix barclayii*) associated with active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses well-drained, low to tall shrublands indicated by open to closed canopies of *Salix alaxensis*, *Salix arbusculoides*, *Salix pulchra*, and/or *Salix barclayii* associated with active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -60,7 +60,7 @@ In areas further from the active channel, floodplains experience overbank floodi
 
 ## Range
 
-**Range Description:** Occurring on active floodplains and along riparian corridors throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains and along riparian corridors throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
