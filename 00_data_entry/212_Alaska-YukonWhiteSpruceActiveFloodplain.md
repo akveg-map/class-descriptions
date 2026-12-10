@@ -6,7 +6,7 @@
 
 **Code:** 212
 
-**Concept:** This [level] encompasses well-drained forests indicated by canopies dominated by white spruce (*Picea glauca*) and Siberian alder (*Alnus alnobetula* ssp. *fruticosa*) associated with active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses well-drained forests indicated by canopies dominated by *Picea glauca* and *Alnus alnobetula* ssp. *fruticosa* associated with active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -60,7 +60,7 @@ The primary disturbance experienced by floodplain forest and woodlands is floodi
 
 ## Range
 
-**Range Description:** Occurring on active floodplains throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
