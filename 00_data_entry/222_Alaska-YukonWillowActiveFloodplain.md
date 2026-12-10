@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by open to closed stands of tall or low broad-leaved deciduous shrubs. The herbaceous understory is a sparse assemblage of forbs, graminoids, spore-bearing plants, and mosses. Trees are absent and the lichen cover is variable.
+**Structural Description:** This [level] is characterized by open to closed stands of tall or low broadleaf deciduous shrubs. The herbaceous understory is a sparse assemblage of forbs, graminoids, spore-bearing plants, and mosses. Trees are absent and the lichen cover is variable.
 
 **Structural Class:** low shrub; tall shrub
 
