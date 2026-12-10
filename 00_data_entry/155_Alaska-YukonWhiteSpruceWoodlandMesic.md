@@ -6,7 +6,7 @@
 
 **Code:** 155
 
-**Concept:** This [level] encompasses mesic woodlands indicated by canopies dominated by white spruce (*Picea glauca*) and a lower stratum of ericaceous shrubs associated with upland and montane settings in the boreal and sub-boreal regions of interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic woodlands indicated by canopies dominated by *Picea glauca* and a lower stratum of ericaceous shrubs associated with upland and montane settings in the boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
