@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by emergent herbaceous vegetation. It is dominated by perennial, hydrophytic graminoids, forbs, and mosses. Broad-leaved deciduous shrubs and lichens may be present in low abundance. Trees are absent.
+**Structural Description:** This [level] is characterized by emergent herbaceous vegetation. It is dominated by perennial, hydrophytic graminoids, forbs, and mosses. Broadleaf deciduous shrubs and lichens may be present in low abundance. Trees are absent.
 
 **Structural Class:** sedge meadow; forb emergent
 
@@ -58,13 +58,13 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on floodplains and riverine settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on floodplains and riverine settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
 ## Environment
 
-**Environment Description**: This [level] occurs as small patches on flat areas of inactive or abandoned floodplain channels on fluvial deposits. It establishes on very poorly to moderately well drained loamy mineral soils and overlain by a thin to moderately thick organic horizon. Soils range from circumneutral to alkaline and conductivity is moderate. Organic horizons buried during flooding events are commonly present in the soil profile between layers of riverine silts and sands. Permafrost is commonly present in the Central and Northern boreal regions and may be present below 1 m in the Southern boreal.
+**Environment Description**: This [level] occurs as small patches on flat areas of inactive or abandoned floodplain channels on fluvial deposits. It establishes on very poorly to moderately well drained loamy mineral soils and overlain by a thin to moderately thick organic horizon. Soils range from circumneutral to alkaline and conductivity is moderate. Organic horizons buried during flooding events are commonly present in the soil profile between layers of riverine silts and sands. Permafrost is commonly present in the central and northern boreal regions and may be present below 1 m in the Southern boreal.
 
 **Physiography:** [physiography_text]
 
