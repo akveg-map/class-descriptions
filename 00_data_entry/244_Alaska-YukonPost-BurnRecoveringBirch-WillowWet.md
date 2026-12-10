@@ -6,7 +6,7 @@
 
 **Code:** 244
 
-**Concept:** This [level] encompasses recently burned, wet low shrublands indicated by *Betula* and *Salix* species and associated with a variety of topographies in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses recently burned, wet low shrublands indicated by *Betula* and *Salix* species associated with a variety of topographies in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
