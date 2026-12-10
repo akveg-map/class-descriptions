@@ -6,7 +6,7 @@
 
 **Code:** 243
 
-**Concept:** This [level] encompasses wet, deciduous shrublands that are dominated by alders (*Alnus alnobetula* ssp. *fruticosa*, *Alnus incana* ssp. *tenuifolia*) and willows (*Salix* spp.) associated with lowland topographies in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses wet, deciduous shrublands that are dominated by *Alnus* and *Salix* species associated with lowland topographies in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on lowland and riparian settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowland and riparian settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
