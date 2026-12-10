@@ -6,7 +6,7 @@
 
 **Code:** 161
 
-**Concept:** This [level] encompasses dry woodlands indicated by open canopies of quaking aspen (*Populus tremuloides*) on dry and steep south-facing slopes and windswept bluffs in the boreal and sub-boreal regions of interior Alaska and Yukon.
+**Concept:** This [level] encompasses dry woodlands indicated by open canopies of *Populus tremuloides* on dry and steep, south-facing slopes and windswept bluffs in the boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
