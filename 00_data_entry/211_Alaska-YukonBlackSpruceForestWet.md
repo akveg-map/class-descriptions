@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by coniferous trees with an open canopy cover, that are typically stunted in growth. The understory is dominated by low and dwarf ericaceous shrubs. Moss cover is high and dominates the ground cover.
+**Structural Description:** This [level] is characterized by open canopies of coniferous trees, that are typically stunted in growth. The understory is dominated by low and dwarf ericaceous shrubs and hydrophytic graminoids. Accessory forbs may be present in low abundance. Moss cover is high and dominates the groundcover.
 
 **Structural Class:** dwarf needleleaf forest
 
