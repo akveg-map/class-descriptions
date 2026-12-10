@@ -6,7 +6,7 @@
 
 **Code:** 115
 
-**Concept:** This [level] encompasses mesic to moist forests indicated by canopies dominated by a mixture of coniferous (*Picea glauca*, *Picea mariana*) and deciduous (*Populus* spp., *Betula neoalaskana*) trees associated with upland settings in the boreal region of central interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic to moist forests indicated by canopies dominated by a mixture of coniferous (*Picea glauca*, *Picea mariana*) and deciduous (*Populus* spp., *Betula neoalaskana*) trees. The type is associated with upland settings in the boreal region of central interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open to closed canopy of coniferous and broad-leaved deciduous trees. Herbaceous species contribute little to the understory cover which is dominated by tall and low shrubs. Ground cover is dominated by feathermosses and lichen cover is sparse.
+**Structural Description:** This [level] is characterized by an open to closed canopy of needleleaf coniferous and broadleaf deciduous trees. The understory is dominated by tall and low shrubs. Groundcover is dominated by feathermosses; the cover of herbaceous and lichen species is sparse.
 
 **Structural Class:** mixed forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by an open to closed canopy codominated by *Picea glauca*, *Picea mariana*, and deciduous (*Betula neoalaskana*, *Populus balsamifera* ssp. *balsamifera*, *Populus tremuloides*) trees. Low deciduous shrubs dominate the understory; common species include *Salix pulchra* (wetter sites), *Salix bebbiana* (more mesic sites, more prominent after fire), and *Rosa acicularis*. Low and dwarf ericaceous shrubs such as *Rhododendron groenlandicum*, *Vaccinium vitis-idaea*, and *Empetrum nigrum* dominate the lower strata. The herbaceous layer is often sparse where *Calamagrostis canadensis*, *Chamerion angustifolium*, and *Geocaulon lividum* are the most common and abundant species. Ground cover dominance varies by stand age. Early seral stands following fire are indicated by an abundance of acrocarpous mosses such as, *Polytrichum* spp. and *Ceratodon purpureus*. Older stands may be dominated by feathermosses such as *Hylocomium splendens*, *Ptilium crista-castrensis*, and lichens of the *Peltigera* genera.
+**Floristics Description:** This [level] is indicated by an open to closed canopy codominated by *Picea glauca*, *Picea mariana*, and deciduous (*Betula neoalaskana*, *Populus balsamifera* ssp. *balsamifera*, *Populus tremuloides*) trees. Low deciduous shrubs dominate the understory; common species include *Salix pulchra* (wetter sites), *Salix bebbiana* (more mesic sites, more prominent after fire), and *Rosa acicularis*. Low and dwarf ericaceous shrubs such as *Rhododendron groenlandicum*, *Vaccinium vitis-idaea*, and *Empetrum nigrum* dominate the lower strata. The herbaceous layer is often sparse where *Calamagrostis canadensis*, *Chamerion angustifolium*, and *Geocaulon lividum* are the most common species. Groundcover dominance varies by stand age; following fire, early seral stands  are indicated by an abundance of acrocarpous mosses such as *Ceratodon purpureus* and speices of *Polytrichum* whereas older stands tend to be dominated by feathermosses such as *Hylocomium splendens*, *Ptilium crista-castrensis*, and lichens in the *Peltigera* genera.
 
 [diagnostic_plot]
 
@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** This type represents a middle stage of forest succession following mesic shrublands or deciduous forests and woodlands. In the absence of fire, sites will eventually transition to mixed spruce or white spruce forests or woodlands. Large-scale disturbances include fire, mass wasting, and infestations by insect pests, particularly spruce bark beetles. Summer lightning strikes are responsible for the ignition of most fires in boreal forest communities in Alaska. The scale and size of these fires have increased since the 1970s, likely due to regional warming and loss of permafrost associated with global climate change. Mass wasting events in this class are most associated with landslides, avalanches, and bank erosion on streams and rivers. Spruce bark beetles are a particular threat to spruce stands throughout interior Alaska. Beetle larvae feed on the phloem of spruce trees and can result in extensive tree mortality that in turn, fuel wildland fire.
+**Dynamics Description:** This type represents a mid-seral stage following mesic shrublands or deciduous forests and woodlands. In the absence of wildland fire, sites will eventually transition to mixed spruce or white spruce forests or woodlands. Large-scale disturbances include wildland fire, mass wasting, and infestations by insect pests, particularly spruce bark beetles. Summer lightning strikes are responsible for the ignition of most fires in boreal Alaska. The severity and extent of these fires have increased since the 1970s, likely due to regional warming and loss of permafrost associated with global climate change. Mass wasting events in this class are most associated with landslides, avalanches, and bank erosion on streams and rivers. Spruce bark beetles (*Dendroctonus rufipennis*) are a particular threat to spruce stands throughout interior Alaska. Beetle larvae feed on the phloem of spruce trees and can result in extensive tree mortality that in turn, fuel wildland fire.
 
 ## Range
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type occurs on upland, south-facing slopes associated with residual soils, hillside colluvium, and loess. Sites are moderately well drained to excessively well-drained; the primary source of hydrologic input in direct precipitation and snowmelt. Soils typically have a thin to moderately thick organic horizon over loamy, sandy, or rubbly substrates. They range from acidic to circumneutral and have low electric conductivity. Permafrost is discontinuous and where present, typically occurs below two meters.
+**Environment Description**: This type occurs on upland, south-facing slopes associated with residual soils, hillside colluvium, and loess. Sites are moderately well drained to excessively well drained; the primary sources of water are direct precipitation and snowmelt. Soils typically have a thin to moderately thick organic horizon over loamy, sandy, or rubbly substrates. They range from acidic to circumneutral and have low electric conductivity. Permafrost is discontinuous and where present, typically occurs below two meters.
 
 **Physiography:** [physiography_text]
 
