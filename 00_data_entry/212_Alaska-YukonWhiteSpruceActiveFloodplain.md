@@ -6,7 +6,7 @@
 
 **Code:** 212
 
-**Concept:** This [level] encompasses well-drained forests indicated by canopies dominated by *Picea glauca* and *Alnus alnobetula* ssp. *fruticosa* associated with active floodplains in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses well-drained forests indicated by canopies dominated by *Picea glauca* and *Alnus alnobetula* ssp. *fruticosa* associated with active floodplains in the boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open to closed canopy dominated by coniferous trees. The understory is dominated by tall and low deciduous shrubs. Forbs, graminoids, and spore-bearing plants are common in the herbaceous understory. Feathermosses are abundant and dominate the ground cover.
+**Structural Description:** This [level] is characterized by an open to closed canopy dominated by coniferous trees. The understory is dominated by tall and low broadleaf, deciduous shrubs. Forbs, graminoids, and spore-bearing plants are common in the herbaceous understory. Feathermosses are abundant and dominate the groundcover with moderate contributions from lichens.
 
 **Structural Class:** needleleaf forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by *Picea glauca* which dominates the canopy; *Picea mariana* and *Populus balsamifera* ssp. *balsamifera* (*Populus balsamifera* ssp. *trichocarpa* in the subboreal transition zone) are common associates. Highly constant shrubs of this type include *Alnus alnobetula* ssp. *fruticosa*, *Alnus incana* ssp. *tenuifolia*, *Salix glauca*, *Rosa acicularis*, and *Shepherdia canadensis*. Dwarf shrubs such as *Linnaea borealis*, *Vaccinium vitis-idaea*, *Arctous rubra*, and *Rhododendron groenlandicum* may also be present in the lower strata. *Calamagrostis canadensis* and *Equisetum arvense* dominate the herbaceous understory, along with scattered ferns and forbs as sites stabilize over time. Highly constant forbs include Mertensia paniculata, *Rubus arcticus*, *Hedysarum americanum*, and *Geocaulon lividum*. Characteristic mosses include *Hylocomium splendens* and *Rhytidiadelphus triquetrus* which dominate the ground cover. Lichens such as those in the *Peltigera*, *Lobaria* and *Parmelia* genera are common on tree bark and downed trees.
+**Floristics Description:** This [level] is indicated by *Picea glauca* which dominates the canopy; *Picea mariana* and *Populus balsamifera* ssp. *balsamifera* (*Populus balsamifera* ssp. *trichocarpa* in the subboreal transition zone) are common associates. Highly constant shrubs of this type include *Alnus alnobetula* ssp. *fruticosa*, *Alnus incana* ssp. *tenuifolia*, *Salix glauca*, *Rosa acicularis*, and *Shepherdia canadensis*. Dwarf shrubs such as *Linnaea borealis*, *Vaccinium vitis-idaea*, *Arctous rubra*, and *Rhododendron groenlandicum* may also be present in the lower strata. *Calamagrostis canadensis* and *Equisetum arvense* dominate the herbaceous understory, along with scattered ferns and forbs as sites stabilize over time. Highly constant forbs include Mertensia paniculata, *Rubus arcticus*, *Hedysarum americanum*, and *Geocaulon lividum*. Characteristic mosses include *Hylocomium splendens*, *Climacium dendroides*, and *Rhytidiadelphus triquetrus* which dominate the groundcover. Lichens such as those in the *Peltigera*, *Lobaria* and *Parmelia* genera are common on tree bark and downed trees.
 
 [diagnostic_plot]
 
