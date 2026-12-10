@@ -6,7 +6,7 @@
 
 **Code:** 173
 
-**Concept:** This [level] encompasses dry to mesic shrublands co-dominated by evergreen or broad-leaved deciduous dwarf shrubs and lichens associated with exposed, windswept areas in the boreal and sub-boreal regions of interior Alaska and Yukon.
+**Concept:** This [level] encompasses dry to mesic shrublands co-dominated by evergreen or broad-leaved, deciduous dwarf shrubs and lichens associated with exposed, windswept areas in the boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring in montane and alpine settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring in montane and alpine settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
