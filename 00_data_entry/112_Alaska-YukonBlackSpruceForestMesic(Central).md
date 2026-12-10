@@ -6,7 +6,7 @@
 
 **Code:** 112
 
-**Concept:** This [level] encompasses mesic to moist forests indicated by open to closed canopies dominated by *Picea mariana* and ericaceous shrubs associated with lowland settings in the boreal region of central interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic to moist forests indicated by open to closed canopies dominated by *Picea mariana* and ericaceous shrubs. This  type is associated with lowland settings in the boreal region of central interior Alaska and Yukon.
 
 **Photos:** S:\Ecology\Alaska_NVC\Alliance Review 2026\Boreal Map Class Descriptions\MapClassPhotos_Boreal\G579\G579_001.jpg
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open or closed canopy of coniferous trees interspersed with tall, broad-leaved deciduous shrubs and ericaceous shrubs. Herbaceous species contribute little to the understory cover which is dominated by tall and low shrubs. Ground cover is dominated by feathermosses and fruticose lichens.
+**Structural Description:** This [level] is characterized by an open or closed canopy of needleleaf coniferous trees interspersed with tall, broadleaved deciduous shrubs and ericaceous shrubs. Herbaceous species contribute little to the understory cover which is dominated by tall and low shrubs. Ground cover is dominated by feathermosses and fruticose lichens.
 
 **Structural Class:** needleleaf forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by mature black spruce (*Picea mariana*) trees. *Picea glauca*, *Populus tremuloides*, or *Betula neoalaskana* may co-dominate in mid-seral stands. Open canopies may be interspersed with tall shrubs such as *Alnus alnobetula* ssp. *fruticosa* and *Salix bebbiana*, whereas tall shrubs may be replaced by low and dwarf shrubs in forests with closed canopies. Highly constant low shrubs are *Rosa acicularis*, *Rhododendron groenlandicum*, *Vaccinium uliginosum*, *Dasiphora fruticosa*, and *Betula* species. Common dwarf shrubs include *Arctous rubra*, *Vaccinium vitis-idaea*, and *Empetrum nigrum*. The lower herbaceous strata are sparse but common species are *Carex* spp., *Rubus chamaemorus*, *Geocaulon lividum*, *Equisetum sylvaticum*, and *Equisetum arvense*. Nonvascular species typically form thick, lush mats on the forest floor and are an important indicator of the type. Characteristic species include the mosses *Hylocomium splendens*, *Dicranum scoparium*, *Pleurozium schreberii* and *Polytrichum* species, and lichens of the *Cladonia*, and *Peltigera* genera.
+**Floristics Description:** This [level] is indicated and dominated by mature black spruce (*Picea mariana*) trees. *Picea glauca*, *Populus tremuloides*, or *Betula neoalaskana* may co-dominate in mid-seral stands. Open canopies may be interspersed with tall shrubs such as *Alnus alnobetula* ssp. *fruticosa* and *Salix bebbiana*, whereas tall shrubs may be replaced by low and dwarf shrubs in forests with closed canopies. Highly constant low shrubs are *Rosa acicularis*, *Rhododendron groenlandicum*, *Vaccinium uliginosum*, *Dasiphora fruticosa*, and *Betula* species. Common dwarf shrubs include *Arctous rubra*, *Vaccinium vitis-idaea*, and *Empetrum nigrum*. The lower herbaceous strata are sparse but common species are *Carex* spp., *Rubus chamaemorus*, *Geocaulon lividum*, *Equisetum sylvaticum*, and *Equisetum arvense*. Nonvascular species typically form thick, lush mats on the forest floor and are an important indicator of the type. Characteristic species include the mosses *Hylocomium splendens*, *Dicranum scoparium*, *Pleurozium schreberii*, *Polytrichum* species, and lichens of the *Cladonia* and *Peltigera* genera.
 
 [diagnostic_plot]
 
@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** This type represents a mid- to late-seral stage of forested landscapes that follow white spruce stands and deciduous forests and woodlands. Large-scale disturbances include fire, mass wasting and infestations by insect pests, particularly spruce bark beetles. Summer lightning strikes are responsible for the ignition of most fires in boreal forest communities in Alaska. During extreme drought, all components of the forest canopy become highly flammable and burn readily. The scale and size of these fires have increased since the 1970s, likely due to regional warming and loss of permafrost associated with global climate change. Mass wasting events are also associated with these changes, as the thawing of permafrost causes the ground to slump, slide and collapse. These events are also associated with stream erosion. Spruce bark beetles are a particular threat to spruce stands throughout interior Alaska. Beetle larvae feed on the phloem of spruce trees and can result in extensive tree mortality that in turn, fuel wildland fire.
+**Dynamics Description:** This type represents a mid- to late-seral stage of forested landscapes that follow white spruce stands and deciduous forests and woodlands. Large-scale disturbances include fire, mass wasting and infestations by insect pests, particularly spruce bark beetles. Summer lightning strikes are responsible for the ignition of most fires in boreal forest communities in Alaska. During extreme drought, all components of the forest canopy become highly flammable and burn readily. The scale and size of these fires have increased since the 1970s, likely due to regional warming and loss of permafrost associated with global climate change. Mass wasting events are also associated with these changes, as the thawing of permafrost causes the ground to slump, slide and collapse. These events are also associated with stream erosion. Spruce bark beetles (*Dendroctonus rufipennis*) are a particular threat to spruce stands throughout interior Alaska. Beetle larvae feed on the phloem of spruce trees and can result in extensive tree mortality that in turn, fuel wildland fire.
 
 ## Range
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type occurs on slopes, inactive alluvial deposits, and north-facing slopes. Soils are cold and organic-rich, often featuring a moderate to thick, slightly acidic organic horizon over silt loams. Sites range from moderately well-drained, to well-drained. At sites with moderate drainage, permafrost may be present within the first meter, whereas permafrost may be deep or absent at sites with better drainage. This type differs from wet black spruce forests in drainage and landscape position; wet black spruce types are poorly drained, occur in basins, and supports plant species that thrive in saturated soil conditions, such as *Sphagnum* moss species.
+**Environment Description**: This lowland type occurs on inactive alluvial deposits and north-facing slopes. Soils are cold and organic-rich, often featuring a moderate to thick, slightly acidic organic horizon over silt loams. Sites range from moderately well-drained, to well-drained. At sites with moderate drainage, permafrost may be present within the first meter, whereas permafrost may be deep or absent at sites with comparitively better drainage. This type differs from wet *Picea mariana* forests in drainage and landscape position; wet *Picea marinana* types are poorly drained, tend to occur in basins, and support plant species that thrive in saturated soil conditions, such as *Sphagnum* species.
 
 **Physiography:** [physiography_text]
 
