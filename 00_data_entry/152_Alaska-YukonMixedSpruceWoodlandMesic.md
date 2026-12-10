@@ -6,7 +6,7 @@
 
 **Code:** 152
 
-**Concept:** This [level] encompasses mesic woodlands indicated by canopies dominated by coniferous trees (*Picea glauca*, *Picea mariana*) and a lower stratum of broad-leaved deciduous and ericaceous shrubs associated with upland and riverine settings in boreal and sub-boreal regions of interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic woodlands indicated by canopies co-dominated by *Picea glauca* and *Picea mariana* and a lower strata of broad-leaved deciduous and ericaceous shrubs associated with upland and riverine settings in boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
