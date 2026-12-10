@@ -6,7 +6,7 @@
 
 **Code:** 186
 
-**Concept:** This [level] encompasses mesic shrublands dominated by tall or low willow (*Salix* spp.) shrubs associated with low elevation to subalpine landscapes in the boreal and sub-boreal regions of interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic shrublands dominated by tall or low *Salix* shrubs associated with low elevation to subalpine landscapes in the boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
