@@ -6,7 +6,7 @@
 
 **Code:** 211
 
-**Concept:** This [level] encompasses wet forests associated with inactive floodplains, wet depressions, and the edges of peatlands throughout boreal and sub-boreal regions Alaska and Yukon. It is indicated by canopies dominated by black spruce (*Picea mariana*) and understories dominated by ericaceous shrubs and *Sphagnum* mosses.
+**Concept:** This [level] encompasses wet forests indicated by mature *Picea mariana*, dwarf ericaceous shrubs, and *Sphagnum* mosses associated with inactive floodplains, wet depressions, and the edges of peatlands throughout boreal and sub-boreal regions Alaska and Yukon. 
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on lowland settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowland settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
