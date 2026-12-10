@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by emergent herbaceous vegetation. It is dominated by perennial, hydrophytic sedges, grasses, and mosses. Emergent forbs, deciduous shrubs, and lichens may be present in low abundance. Trees are absent.
+**Structural Description:** This [level] is characterized by emergent herbaceous vegetation. It is dominated by perennial, hydrophytic sedges, grasses, and mosses. Emergent forbs, broadleaf deciduous shrubs, and lichens may be present in low abundance. Trees are absent.
 
 **Structural Class:** graminoid emergent; sedge meadow
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by combinations of hydrophytic sedges, *Calamagrostis canadensis*, and brown mosses (non-*Sphagnum* mosses). Characteristic and highly constant sedges include *Carex aquatilis*, *Carex saxatilis*, *Carex utriculata*, *Carex atherodes*, and *Eriophorum angustifolium*, which co-dominate with *Calamagrostis canadensis* and/or *Calamgarostis inexpansa*. Forbs such as *Comarum palustre*, *Galium trifidum*, *Polemonium acutiflorum*, *Geum macrophyllum*, and *Equisetum palustre* and deciduous shrubs such as *Salix* spp. are highly constant and may be present in low abundance. Characteristic mosses of these communities include *Scorpidium scorpioides*, *Campylium stellatum* and *Calliergon* species.
+**Floristics Description:** This [level] is indicated by combinations of hydrophytic sedges, *Calamagrostis canadensis*, and brown mosses (non-*Sphagnum* mosses). Characteristic and highly constant sedges include *Carex aquatilis*, *Carex saxatilis*, *Carex utriculata*, *Carex atherodes*, and *Eriophorum angustifolium*, which co-dominate with *Calamagrostis canadensis* and/or *Calamgarostis inexpansa*. Forbs such as *Comarum palustre*, *Galium trifidum*, *Polemonium acutiflorum*, *Geum macrophyllum*, and *Equisetum palustre* and deciduous shrubs such as *Salix* spp. are highly constant and may be present in low abundance. Characteristic mosses that dominate the groundcover of sites include *Scorpidium scorpioides*, *Campylium stellatum* and *Calliergon* species.
 
 [diagnostic_plot]
 
@@ -58,13 +58,13 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on floodplains and riverine settings throughout the Central, Southern, and Northern boreal regions of interior Alaska and the Yukon Territories.
+**Range Description:** Occurring on floodplains and riverine settings throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
 ## Environment
 
-**Environment Description**: This [level] occurs as small patches on flat areas of inactive or abandoned floodplain channels on fluvial deposits. It establishes on very poorly to moderately well drained loamy mineral soils and overlain by a thin to moderately thick organic horizon. Soils range from circumneutral to acidic and conductivity is low. Organic horizons buried during flooding events are commonly present in the soil profile between layers of riverine silts and sands. Permafrost is commonly present in the Central and Northern boreal regions and may be present below 1 m in the Southern boreal.
+**Environment Description**: This [level] occurs as small patches on flat areas of inactive or abandoned floodplain channels on fluvial deposits. It establishes on very poorly to moderately well drained loamy mineral soils and overlain by a thin to moderately thick organic horizon. Soils range from circumneutral to acidic and conductivity is low. Organic horizons buried during flooding events are commonly present in the soil profile between layers of riverine silts and sands. Permafrost is commonly present in the central and northern boreal regions and may be present below 1 m in the southern boreal.
 
 **Physiography:** [physiography_text]
 
