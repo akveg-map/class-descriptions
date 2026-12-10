@@ -6,7 +6,7 @@
 
 **Code:** 202
 
-**Concept:** This [level] encompasses forested bogs indicated by scattered, stunted black spruce trees, hydrophytic graminoids, and *Sphagnum* mosses associated with lowland topographies in the boreal and sub-boreal regions of interior Alaska and Yukon. 
+**Concept:** This [level] encompasses forested bogs indicated by scattered, stunted *Picea mariana*, hydrophytic graminoids, and *Sphagnum* mosses associated with lowland topographies in the boreal and sub-boreal regions of interior Alaska and Yukon. 
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -60,7 +60,7 @@ Mean fire return intervals are longer for wet and boggy black spruce communities
 
 ## Range
 
-**Range Description:** Occurring on lowland settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowland settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Common
 
