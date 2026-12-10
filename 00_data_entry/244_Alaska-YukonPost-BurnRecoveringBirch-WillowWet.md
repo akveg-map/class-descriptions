@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by low, broad-leaved deciduous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs, graminoids, and mosses.
+**Structural Description:** This [level] is characterized by low, broadleaf deciduous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs, graminoids, and mosses. Trees and lichens are absent.
 
 **Structural Class:** low shrub
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by the dominance of birch (*Betula glandulosa*, *Betula nana*) and willow (*Salix pulchra*, *Salix barclayii*, *Salix bebbiana*, *Salix pseudomonticola*) shrubs occurring in recently burned areas. Charred snags are common. Floristic assemblages are similar to the Birch-Willow Wet shrubland class, though less diverse and often dominated by just a few species. Highly constant species in the herbaceous layer include *Calamagrostis canadensis*, *Carex aquatilis*, *Carex biglowii*, and *Eriophorum vaginatum* and sites often support the development of tussocks. Moss cover ranges from low to high and *Hylocomium splendens*, *Pleurozium schreberi*, and *Sphagnum* species are commonly dominant.
+**Floristics Description:** This [level] is indicated by the dominance of *Betula glandulosa*, *Betula nana*,*Salix pulchra*, *Salix barclayii*, *Salix bebbiana*, *Salix pseudomonticola* occurring in recently burned areas. Charred snags are common. Floristic assemblages are similar to the Birch-Willow Wet shrubland class, though less diverse and often dominated by just a few species. Highly constant species in the herbaceous layer include *Calamagrostis canadensis*, *Carex aquatilis*, *Carex biglowii*, and *Eriophorum vaginatum* and sites often support the development of tussocks. Moss cover ranges from low to high and *Hylocomium splendens*, *Pleurozium schreberi*, and *Sphagnum* species are commonly dominant.
 
 [diagnostic_plot]
 
