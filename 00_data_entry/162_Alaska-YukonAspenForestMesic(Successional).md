@@ -6,7 +6,7 @@
 
 **Code:** 162
 
-**Concept:** This [level] encompasses an early successional and highly productive stage of mesic, deciduous forests indicated by canopies dominated by quaking aspen (*Populus tremuloides*) associated with warm often south-facing slopes in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses an early successional and highly productive stage of mesic, deciduous forests indicated by canopies dominated by *Populus tremuloides* associated with warm, upland settings in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on lowlands and recently burned areas throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowlands and recently burned areas throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Uncommon
 
