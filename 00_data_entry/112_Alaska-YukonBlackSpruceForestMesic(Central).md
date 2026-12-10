@@ -6,7 +6,7 @@
 
 **Code:** 112
 
-**Concept:** This [level] encompasses mesic to moist forests indicated by open to closed canopies dominated by black spruce (*Picea mariana*) and ericaceous shrubs associated with lowland settings in the boreal region of central interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic to moist forests indicated by open to closed canopies dominated by *Picea mariana* and ericaceous shrubs associated with lowland settings in the boreal region of central interior Alaska and Yukon.
 
 **Photos:** S:\Ecology\Alaska_NVC\Alliance Review 2026\Boreal Map Class Descriptions\MapClassPhotos_Boreal\G579\G579_001.jpg
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring in lowland settings throughout the Central boreal region of Alaska and the Yukon Territories.
+**Range Description:** Occurring in lowland settings throughout the central boreal region of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Ubiquitous
 
