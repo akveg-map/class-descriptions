@@ -6,7 +6,7 @@
 
 **Code:** 114
 
-**Concept:** This [level] encompasses mesic to moist forests indicated by canopies dominated by white spruce (*Picea glauca*) and black spruce (*Picea mariana*) trees associated with lowland settings in the boreal region of central interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic to moist forests indicated by canopies dominated by *Picea glauca* and *Picea mariana* associated with lowland settings in the boreal region of central interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and codominated by white (*Picea glauca*) and black spruce (*Picea mariana*) trees. The understory is dominated by tall broad-leaved deciduous shrubs such as *Alnus alnobetula* ssp. *fruticosa*, *Rosa acicularis* and *Salix* spp. and ericaceous shrubs including *Rhododendron groenlandicum*, *Vaccinium uliginsoum*, *Vaccinium vitis-idaea*, *Arctous rubra* and *Empetrum nigrum*. The herbaceous layer is sparse and species-poor, *Calamagrostis canadensis*, *Carex biglowii*, *Equisetum pratense*, and *Geocaulon lividum* are the most common and abundant. Ground cover is dominated by feathermosses such as *Hylocomium splendens* and *Pleurozium schreberii* and lichens of the *Cladonia* and *Peltigera* genera.
+**Floristics Description:** This [level] is indicated and codominated by *Picea glauca* and *Picea mariana*. The understory is dominated by tall broad-leaved deciduous shrubs such as *Alnus alnobetula* ssp. *fruticosa*, *Rosa acicularis* and *Salix* spp. and ericaceous shrubs including *Rhododendron groenlandicum*, *Vaccinium uliginsoum*, *Vaccinium vitis-idaea*, *Arctous rubra* and *Empetrum nigrum*. The herbaceous layer is sparse and species-poor, *Calamagrostis canadensis*, *Carex biglowii*, *Equisetum pratense*, and *Geocaulon lividum* are the most common and abundant. Ground cover is dominated by feathermosses such as *Hylocomium splendens* and *Pleurozium schreberii* and lichens of the *Cladonia* and *Peltigera* genera.
 
 [diagnostic_plot]
 
