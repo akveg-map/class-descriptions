@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by low broad-leaved deciduous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs, graminoids, and mosses.
+**Structural Description:** This [level] is characterized by tall and low broadleaf deciduous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs, graminoids, and mosses.
 
 **Structural Class:** low shrub
 
