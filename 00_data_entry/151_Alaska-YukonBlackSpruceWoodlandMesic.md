@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse or open canopy of coniferous trees, a low to dwarf shrub understory, and lower strata comprised of forbs, mosses and lichens. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted. Contributions from graminoids are variable with no single species assuming dominance.
+**Structural Description:** This [level] is characterized by a sparse or open canopy of coniferous trees, a low- to dwarf shrub understory, and lower strata comprised of forbs, mosses and lichens. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted. Contributions from graminoids are variable with no single species assuming dominance.
 
 **Structural Class:** needleleaf forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by an open canopy of *Picea mariana*, dwarf- to low ericaceous shrubs and *Cladonia* lichens. Moist sites are indicated by an understory dominated by *Salix pulchra*, *Betula nana* and dwarf ericaceous shrubs such as *Rhododendron tomentosum* ssp. *decumbens*, *Empetrum nigrum*, and *Vaccinium vitis-idaea*. Relatively drier, mesic sites are indicated by an understory dominated by *Betula glandulosa*, *Rhododendron groenlandicum*, and *Vaccinium uliginosum*. The herbaceous layer is sparse and scattered, common species include *Rubus chamaemorus*, *Carex bigelowii*, *Petasites frigidus*, *Eriophorum vaginatum*, and *Equisetum sylvaticum*. The ground layer of wetter sites is dominated by hydrophytic mosses such as *Sphagnum* spp. *Aulacomnium* spp., and *Tomentypnum nitens* while feathermosses (*Hylocomium splendens*, *Pleurozium schreberii*) dominate drier, mesic sites. Lichens of the *Cladonia* and *Flavocetraria* genera are common and abundant.
+**Floristics Description:** This [level] is indicated and dominated by an open canopy of *Picea mariana*, dwarf- to low ericaceous shrubs and *Cladonia* lichens. Moist sites are indicated by an understory dominated by *Salix pulchra*, *Betula nana* and dwarf ericaceous shrubs such as *Rhododendron tomentosum* ssp. *decumbens*, *Empetrum nigrum*, and *Vaccinium vitis-idaea*. Relatively drier, mesic sites are indicated by an understory dominated by *Betula glandulosa*, *Rhododendron groenlandicum*, and *Vaccinium uliginosum*. The herbaceous layer is sparse and scattered, common species include *Rubus chamaemorus*, *Carex bigelowii*, *Petasites frigidus*, *Eriophorum vaginatum*, and *Equisetum sylvaticum*. Groundcover of wetter sites is dominated by hydrophytic mosses such as *Sphagnum* spp. *Aulacomnium* spp., and *Tomentypnum nitens* while feathermosses (*Hylocomium splendens*, *Pleurozium schreberii*) dominate drier, mesic sites. Lichens of the *Cladonia* and *Flavocetraria* genera are common and abundant.
 
 [diagnostic_plot]
 
