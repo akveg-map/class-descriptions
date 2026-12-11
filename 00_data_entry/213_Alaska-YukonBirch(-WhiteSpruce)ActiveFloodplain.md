@@ -1,6 +1,6 @@
 ## Overview
 
-**Unit Name:** Alaska-yukon Birch (-White Spruce) Active Floodplain
+**Unit Name:** Alaska-Yukon Birch (-White Spruce) Active Floodplain
 
 **Level:** Map Class
 
@@ -60,7 +60,7 @@ In areas further from the active channel, floodplains experience overbank floodi
 
 ## Range
 
-**Range Description:** Occurring on active floodplains and riparian corridors throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains and riparian corridors throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territory.
 
 **Rarity on Landscape:** Uncommon
 
