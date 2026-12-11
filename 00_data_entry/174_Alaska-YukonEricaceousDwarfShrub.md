@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type occurs on mountain hill slopes, side slopes, summits and ridges in montane settings. Relative to other alpine map classes, ericaceous dwarf shrublands occupy colder and moister sites such as north-facing slopes and late-lying snowbeds. It develops over well-drained mineral soils overlain by a thin organic horizon. Substrates are derived from hillside colluvium, weathered bedrock, talus, young moraine, solifluction and glacial till deposits. Soil pH ranges from acidic to circumacidic and conductivity is low.  Permafrost is discontinuous in the Southern and Central boreal and continuous in the Northern boreal regions, though typically absent at higher elevations and where soils are excessively well drained.
+**Environment Description**: This type occurs on mountain hill slopes, side slopes, summits and ridges in montane settings. Relative to other alpine map classes, ericaceous dwarf shrublands occupy colder and moister sites such as north-facing slopes and late-lying snowbeds. It develops over well-drained mineral soils overlain by a thin organic horizon. Substrates are derived from hillside colluvium, weathered bedrock, talus, young moraine, solifluction and glacial till deposits. Soil pH ranges from acidic to circumacidic and conductivity is low.  Permafrost is discontinuous in the southern and central boreal and continuous in the northern boreal regions, though typically absent at higher elevations and where soils are excessively well drained.
 
 **Physiography:** [physiography_text]
 
