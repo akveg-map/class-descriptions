@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse to open canopy of deciduous trees. The lower strata are typically dominated by low to dwarf shrubs, herbs, and graminoids.
+**Structural Description:** This [level] is characterized by a sparse to open canopy of deciduous trees. The lower strata are typically dominated by low to dwarf shrubs, herbs, and graminoids. Mosses and lichens are common and abundant.
 
 **Structural Class:** broadleaf forest
 
