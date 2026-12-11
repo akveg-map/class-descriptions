@@ -60,7 +60,7 @@ In boreal Alaska, woodlands generally occur at the climatic tolerance of tree sp
 
 ## Range
 
-**Range Description:** Occurring on upland and riverine settings throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territories.
+**Range Description:** Occurring on upland and riverine settings throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territory.
 
 **Rarity on Landscape:** Common
 
