@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by low and dwarf, broad-leaved deciduous and ericaceous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs and graminoids. Moss and lichen cover and occupy much of the ground.
+**Structural Description:** This [level] is characterized by low broadleaf, deciduous and dwarf ericaceous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs and graminoids. Moss and lichen cover and occupy much of the ground.
 
 **Structural Class:** low shrub; dwarf shrub
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by low or dwarf *Betula* and ericaceous shrubs. Highly constant and indicative species include *Betula glandulosa*, *Betula nana*, *Rhododendron tomentosum* ssp. *decumbens*, *Empetrum nigrum*, *Arctous alpina*, *Vaccinium uliginosum*, and *Vaccinium vitis-idaea*. The herbaceous layer is sparse where commonly occurring species include graminoids such as, *Festuca altaica*, *Calamagrostis canadensis*, *Carex bigelowii*, *Carex microchaeta* and forbs such as *Rubus chamaemorus*, *Pedicularis* spp. and *Chamerion angustifolium*. Ground cover is dominated by *Polytrichum* spp. and the feathermosses *Hylocomium splendens* and *Pleurozium schreberii* and lichens of the *Cladonia* and *Stereocaulon* genera. At higher elevations, lichens become more abundant than mosses and low shrubs become less abundant than dwarf or prostrate shrubs.
+**Floristics Description:** This [level] is indicated and dominated by low or dwarf *Betula* and ericaceous shrubs. Highly constant and indicative species include *Betula glandulosa*, *Betula nana*, *Rhododendron tomentosum* ssp. *decumbens*, *Empetrum nigrum*, *Arctous alpina*, *Vaccinium uliginosum*, and *Vaccinium vitis-idaea*. The herbaceous layer is sparse where commonly occurring species include graminoids such as, *Festuca altaica*, *Calamagrostis canadensis*, *Carex bigelowii*, *Carex microchaeta* and forbs such as *Rubus chamaemorus*, *Pedicularis* spp. and *Chamerion angustifolium*. Groundcover is dominated by *Polytrichum* spp. and the feathermosses *Hylocomium splendens* and *Pleurozium schreberii* and lichens of the *Cladonia* and *Stereocaulon* genera. At higher elevations, lichens become more abundant than mosses and low shrubs become less abundant than dwarf or prostrate shrubs.
 
 [diagnostic_plot]
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on upland and alpine settings throughout the Central, Southern, and Northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on upland and alpine settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Common
 
