@@ -6,7 +6,7 @@
 
 **Code:** 204
 
-**Concept:** This [level] encompasses ombrotrophic wetlands indicated and dominated by dwarf- to low- broad-leaved, deciduous and ericaceous shrubs, hydrophytic sedges, and *Sphagnum* mosses associated with low-lying topographies in the boreal and sub-boreal regions of interior Alaska and Yukon.
+**Concept:** This [level] encompasses ombrotrophic wetlands indicated and dominated by dwarf- to low- broadleaf, deciduous and ericaceous shrubs, hydrophytic sedges, and *Sphagnum* mosses associated with low-lying topographies in the boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by dwarf- to low-shrubs, hydrophytic sedges and mosses. Forbs, spore-bearing plants, and lichens may be present in low abundance. Trees and tussocks are absent.
+**Structural Description:** This [level] is characterized by dwarf- to low broadleaf, deciduous and ericaceous shrubs, hydrophytic sedges and mosses. Forbs, spore-bearing plants, and lichens may be present in low abundance. Trees and tussocks are absent.
 
 **Structural Class:** bog meadow; dwarf shrub; low shrub
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by hydrophytic shrubs, sedges and mosses in the *Sphagnum* genus. Highly constant shrubs in the upper strata include *Betula nana*, *Salix pulchra*, *Salix barclayii*, *Salix myrtillifolia*, *Myrica gale*, *Vaccinium uliginosum*, and *Chamaedaphne calyculata*. Dwarf shrubs such as *Vaccinium vitis-idaea*, *Rhododendron tomentosum*, *Oxycoccus microcarpus*, *Empetrum nigrum*, and *Andromeda polifolia* dominate the lower strata. Hydrophytic sedges of the *Carex* and *Eriophorum* genera typically dominate the herbaceous layer with minor contributions from forbs such as *Rubus chamaemorus*, *Comarum palustre*, and *Drosera rotundifolia*.  *Sphagnum* mosses typically dominate the ground cover, but other bryophytes such as *Mylia anomala*, *Polytrichum strictum*, and *Aulacomnium palustre* are also characteristic of ombrotrophic peatlands. Lichens, such as those in the *Peltigera* and *Cladonia* genera may be present in low abundance on mesic microhighs
+**Floristics Description:** This [level] is indicated and dominated by hydrophytic shrubs, sedges and mosses in the *Sphagnum* genus. Highly constant shrubs in the upper strata include *Betula nana*, *Salix pulchra*, *Salix barclayii*, *Salix myrtillifolia*, *Myrica gale*, *Vaccinium uliginosum*, and *Chamaedaphne calyculata*. Dwarf shrubs such as *Vaccinium vitis-idaea*, *Rhododendron tomentosum*, *Oxycoccus microcarpus*, *Empetrum nigrum*, and *Andromeda polifolia* dominate the lower strata. Hydrophytic sedges of the *Carex* and *Eriophorum* genera typically dominate the herbaceous layer with minor contributions from forbs such as *Rubus chamaemorus*, *Comarum palustre*, and *Drosera rotundifolia*.  *Sphagnum* mosses typically dominate the groundcover, but other bryophytes such as *Mylia anomala*, *Polytrichum strictum*, and *Aulacomnium palustre* are also characteristic of ombrotrophic peatlands. Lichens, such as those in the *Peltigera* and *Cladonia* genera may be present in low abundance on mesic microhighs
 
 [diagnostic_plot]
 
