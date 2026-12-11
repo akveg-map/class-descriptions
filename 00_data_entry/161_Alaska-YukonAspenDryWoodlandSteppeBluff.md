@@ -6,7 +6,7 @@
 
 **Code:** 161
 
-**Concept:** This [level] encompasses dry woodlands indicated by open canopies of *Populus tremuloides* on dry and steep, south-facing slopes and windswept bluffs in the boreal and sub-boreal regions of interior Alaska and Yukon.
+**Concept:** This [level] encompasses woodlands indicated by a sparse canopy of *Populus tremuloides* on dry, south-facing slopes and windswept bluffs in the boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse canopy of deciduous trees. The lower strata are typically dominated by low to dwarf shrubs, herbs, and graminoids. Mosses and lichens are common and abundant.
+**Structural Description:** This [level] is characterized by a sparse canopy of broadleaf deciduous trees. The lower strata are typically dominated by low to dwarf shrubs, herbs, and graminoids. Mosses and lichens are common and abundant.
 
 **Structural Class:** broadleaf forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by dry *Populus tremuloides* woodlands, with interspersed communities of shrubs and graminoids; *Betula neoalaskana* is a common associate of the upper canopy. Common shrubs include *Linnaea borealis*, *Juniperus communis*, *Rosa acicularis*, *Viburnum edule* and *Arctostaphylos uva-ursi*. Important graminoids that indicate this type are *Pseudoroegneria spicata*, *Bromus inermis* var. *pumpellianus*, *Calamagrostis purpurascens*, and *Poa glauca*. Characteristic forbs include *Artemisia frigida*, *Artemisia alaskana*, and *Saxifraga tricuspidata*. Foliose lichens are represented by species of the *Dermatocarpon*, *Diploschistes*, *Endocarpon*, *Fulgensia*, *Psora*, *Toninia*, and *Xanthoparmelia* genera. Dry-site mosses such as *Rhytidium rugosum* and *Tortula ruralis* may co-occur.  Predominance of cyanobacteria in the *Collema* genus suggests that biotic soil crusts make important contributions to the nitrogen budget of steppe ecosystems. Steppe bluffs support a disproportionately high diversity and abundance of rare plant taxa including critically imperiled *Botrychium campestre* var. *lineare*, *Cryptantha shackletteana*, *Orobanche fasciculata*, and *Townsendia hookeri*.
+**Floristics Description:** This [level] is indicated by *Populus tremuloides* and dry site assemblages of shrubs and graminoids; *Betula neoalaskana* is a common associate of the upper canopy. Shrubs that indicate the type are: *Linnaea borealis*, *Juniperus communis*, *Rosa acicularis*, *Viburnum edule*, and *Arctostaphylos uva-ursi*. Graminoids that indicate the type are: *Pseudoroegneria spicata*, *Bromus inermis* var. *pumpellianus*, *Calamagrostis purpurascens*, and *Poa glauca*. Characteristic forbs include *Artemisia frigida*, *Artemisia alaskana*, and *Saxifraga tricuspidata*. Foliose lichens are represented by species of the *Dermatocarpon*, *Diploschistes*, *Endocarpon*, *Fulgensia*, *Psora*, *Toninia*, and *Xanthoparmelia* genera. Dry-site mosses such as *Rhytidium rugosum* and *Tortula ruralis* may co-occur. Predominance of cyanobacteria in the *Collema* genus suggests that biotic soil crusts make important contributions to the nitrogen budget of steppe ecosystems. Steppe bluffs support a disproportionately high diversity and abundance of rare plant taxa including critically imperiled *Botrychium campestre* var. *lineare*, *Cryptantha shackletteana*, *Orobanche fasciculata*, and *Townsendia hookeri*.
 
 [diagnostic_plot]
 
@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** Large-scale disturbances affecting steppe bluffs include fire and mass wasting; smaller-scale disturbances include burrowing or grazing by rodents and ungulates. Fire and landslides are thought to favor development of this type by removing competitive forest taxa and exposing mineral soil for colonization by seedlings, thereby altering the competitive balance in favor of faster growing, more readily dispersed plants. Steppe associations depend on disturbance to persist and are thought to be seral to *Populus tremuloides* woodlands. Where there is sufficient moisture, *Betula neoalaskana* and *Picea glauca* are able to colonize the *Populus tremuloides* woodland with a dry *Picea glauca* forest eventually establishing. Following fire, *Populus tremuloides* woodlands may revert to steppe associations. As one of the warmest and driest microclimates in the boreal and Arctic, this type is susceptible to invasion by nonnative ruderal species introduced from more temperate climates.
+**Dynamics Description:** Large-scale disturbances affecting steppe bluffs include wildland fire and mass wasting; burrowing or grazing by rodents and ungulates causes smaller-scale disturbances. Steppe bluff systems are sustained by disturbance. Fire and landslides are thought to promote this type by removing competitive forest taxa and exposing mineral soil for colonization by seedlings, thereby altering the competitive balance in favor of faster growing, more readily dispersed plants. Following fire, *Populus tremuloides* woodlands may revert to herbaceous steppe associations. In the absence of disturbance, *Betula neoalaskana* and *Picea glauca* are able to colonize and a mesic *Picea glauca* forest eventually establishes.  As one of the warmest and driest microclimates in the boreal, this type is susceptible to invasion by nonnative ruderal species introduced from more temperate climates.
 
 ## Range
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type is associated with river bluffs fronting large braided systems in the boreal and the south-facing slopes and summits of pingos in the Arctic. Steppe vegetation develops on steep slopes, oriented to the south at relatively low elevations. Soils are well-drained, silty loams to loams with low organic matter content. Permafrost is typically absent due to warm soil temperatures in the summer and poor insulation in the winter. Soil pH ranges from circumneutral to alkaline and is often elevated by input of carbonate-rich calcium loess. Moisture of steppe soils is strongly limited by exposure to wind, low accumulation and residence of snow, drainage across steep slopes, and high soil evaporation and transpiration caused by the slopes’ direct orientation to the low-angled sun.
+**Environment Description**: This type develops on steep slopes, oriented to the south, adn located at relatively low elevations; in the boreal steppe is often associated with river bluffs fronting large braided systems. Soils are excessively drained loams with variable contribution of slit and low organic matter content. The capacity of steppe systems to retain moisture is strongly reduced by exposure to wind, low accumulation and residence of snow, drainage across steep slopes, and high evapotranspiration caused by the slopes’ direct orientation to the low-angled sun. Soil pH ranges from circumneutral to alkaline and is often elevated by input of calcium carbonate-rich loess. Permafrost is absent due to warm soil temperatures in the summer and poor insulation in the winter.
 
 **Physiography:** [physiography_text]
 
