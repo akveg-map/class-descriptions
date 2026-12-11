@@ -4,7 +4,7 @@
 
 **Level:** Map Class
 
-**Code:** Alaska-Yukon Wet Meadow (Mineral/Riverine)
+**Code:** Alaska-Yukon Sedge Wet Meadow (Mineral/Riverine)
 
 **Concept:** This [level] encompasses sedge-dominated meadows indicated by a diversity of hydrophytic sedges and brown mosses (i.e., non-*Sphagnum* mosses) developing on saturated mineral soils in riverine settings throughout the boreal and sub-boreal regions of interior Alaska and Yukon. 
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on floodplains and riverine settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on floodplains and riverine settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territory.
 
 **Rarity on Landscape:** Uncommon
 
