@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by discontinuous vegetation comprised of rhizomatous graminoids and ruderal forbs. Due to the continual movement of sand that may either expose roots or bury foliage, plant mortality is high, and vegetated cover is low.
+**Structural Description:** This [level] is characterized by highly-discontinuous vegetation comprised of rhizomatous graminoids, ruderal forbs, and low to dwarf shrubs. Due to the continual movement of sand that may either expose roots or bury foliage, plant mortality is high, and vegetated cover is low.
 
 **Structural Class:** forb meadow; graminoid meadow
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by high cover of bare ground with scattered rhizomatous graminoids and ruderal forbs. Characteristic and indicative species are the grasses *Calamagrostis purpurescens*, *Bromus pumpellianus*, and *Festuca rubra* and the forbs, *Oxytropis kobukensis*, *Artemisia borealis*, *Symphyotrichum yukonense*, and *Zygadenus elegans*. Many species of conservation concern, such as Beringian endemic and disjunct species, are known from inland dune systems. Low willow shrubs and dwarf shrubs may establish stabilized dunes over time. Non-vascular cover is low, and mosses are typically absent from active dunes. Lichens of the *Cetraria*, *Stereocaulon*, and *Thamnolia* genera are common and may be present in low abundance on stabilized dunes.
+**Floristics Description:** This [level] is indicated by high cover of bare ground with scattered rhizomatous graminoids, ruderal forbs, and low to dwarf shrubs. Characteristic and indicative species are the grasses *Calamagrostis purpurescens*, *Bromus pumpellianus*, and *Festuca rubra* and the forbs, *Artemisia borealis*, *Plantago canescens*, *Silene acaulis*, and *Zygadenus elegans*. Many species of conservation concern, such as *Carex sabulosa* ssp. *leiophylla*, *Lupinus kuschei*, *Symphyotrichum yukonense*, and *Oxytropis kobukensis*  are known from inland dune systems. The low willow *Salix alaxensis* and the dwarf shrubs *Arctous rubra* and *Dryas integrifolia* establish in on stablized dunes. Non-vascular cover is low, and mosses are typically absent from active dunes. Lichens of the *Cetraria*, *Stereocaulon*, and *Thamnolia* genera are common and may be present in low abundance on stabilized dunes.
 
 [diagnostic_plot]
 
@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** The main disturbance process, which creates and maintains dune systems, is the erosion, transport, and deposition of sand by wind. The rate of vegetation succession on active dunes is largely directed by the orientation of dune surfaces to the prevailing wind, with windward and leeward slopes showing extreme and moderate erosion and deposition effects, respectively. Plant colonization is promoted in topographies that accumulate and retain windblown snow, which provides insulation through the winter and a consistent source of moisture in early in the growing season. Rhizomatous graminoids are typical colonizers and serve to stabilize sands and catch windblown material. Sand, plant fragments, and seeds are thus retained at plant bases, providing microsites for the germination of additional plant species. As the dune stabilizes, plant species diversity and structural complexity increase. To a lesser, more localized extent, animals may disturb dunes. Grazing, trampling, or burrowing by ungulates and small mammals may disturb vegetation, thereby promoting erosion and blowouts.
+**Dynamics Description:** The main disturbance process, which creates and maintains dune systems, is the erosion, transport, and deposition of sand by wind. The rate of vegetation succession on active dunes is largely directed by the orientation of dune surfaces to the prevailing wind, with windward and leeward slopes showing extreme and moderate erosion and deposition effects, respectively. Plant colonization is promoted in topographies that accumulate and retain windblown snow, which provides insulation through the winter and a consistent source of moisture early in the growing season. Rhizomatous graminoids are typical colonizers and serve to stabilize sands and catch windblown material. Sand, plant fragments, and seeds are thus retained at plant bases, providing microsites for the germination of additional plant species. As the dune stabilizes, plant species diversity and structural complexity increase. Boreal dune systems are seral to *Picea glauca, Betula neoalaskana, Populus tremuloides* woodlands, where *Salix species* and *Alnus viridis* ssp. *crispa* occupy the shrub stratum and ericaceous shrubs and foliose lichens provide ground cover. To a lesser, more localized extent, animals may disturb dunes. Grazing, trampling, or burrowing by ungulates and small mammals may disturb vegetation, thereby promoting erosion and blowouts. Moisture balance appears to be the major control of aeolian (wind driven) activity at dune fields within boreal forests, with increased moisture leading to contraction of the dune fields. Because vegetation colonization of active dunes is so closely tied to moisture regimes, active dunes currently exist at a threshold wherein a minor change in climate could impact their future direction more strongly than human activity.
 
 ## Range
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This class primarily occurs on relict sand sheets that developed during the late Pleistocene, when the advance and retreat of glaciers ground underlying rocks into fine sands. Inland dunes can also occur as small patches on lake and river bluffs, drained lake beds, deltas, and ancient moraines. Soils of active inland dunes consist of excessively well-drained unconsolidated sands and loamy sands, resulting in low productivity and fertility as well as deep active layers. Permafrost is absent from active dunes, but may be present under older, stabilized sections.
+**Environment Description**: This upland type primarily occurs on relict sand sheets that were deposited during the late Pleistocene. Boreal dune systems, represented by the Nogahabara Dunes and the Great Kobuk and Little Kobuk Sand Dunes, support a diverse assemblage of aeolian landforms including: parabolic, transverse, longitudinal, and barchanoid dunes, along with sand sheets, blowouts, and precipitation ridges. Soils are excessively drained, well-sorted unconsolidated sands charcterized by low productivity and fertility. While a permafrost thermal regime may be present, excessive drainage precludes the formation of interstisal ice in active dune sands; ice-rich permafrost may be present at depth under older, stabilized sections.
 
 **Physiography:** [physiography_text]
 
