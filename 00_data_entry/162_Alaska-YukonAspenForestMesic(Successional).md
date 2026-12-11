@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This upland type occurs on low-elevation, flat landforms and is commonly associated with glacial till, loess, or residual materials. Soils are acidic to circum-neutral loamy silts or sands that are well- to excessively well drained. Depending on burn intensity, surface orgainics may be thin or absent. While permafrost ranges from discontinous in the central boreal region and isolated in the southern, sub-boreal region, it is either deep or absent in this type.
+**Environment Description**: This upland type occurs on low-elevation, flat landforms and is commonly associated with glacial till, loess, or residual materials. Soils are acidic to circum-neutral loamy silts or sands that are well- to excessively well drained. Depending on burn intensity, surface organics may be thin or absent. While permafrost ranges from discontinuous in the central boreal region and isolated in the southern, sub-boreal region, it is either deep or absent in this type.
 
 **Physiography:** [physiography_text]
 
