@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by tall and low broad-leaved deciduous shrubs. The understory tends to resemble shrub tundra with a high abundance of ericaceous shrubs, sub-shrubs, and non-vascular species. Forbs are a minor component of the understory.
+**Structural Description:** This [level] is characterized by tall and low broadleaf deciduous shrubs. The understory tends to resemble shrub tundra with a high abundance of ericaceous shrubs, sub-shrubs, and non-vascular species. Forbs are a minor component of the understory.
 
 **Structural Class:** low shrub; tall shrub
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by tall and low willow shrubs (*Salix alaxensis*, *Salix richardsonii*, *Salix barclayii*, *Salix glauca*, and *Salix pulchra*) and feathermosses. *Vaccinium uliginosum* and *Betula* spp. are common associates in the upper canopy, but do not assume dominance. Highly constant dwarf shrubs in the lower stratum include *Empetrum nigrum*, *Vaccinium vitis-idaea*, and *Rhododendron tomentosum*. The herbaceous layer is sparse and species-poor, though *Calamagrostis canadensis*, *Chamaenerion angustifolium*, *Sanguisorba stipulata*, and *Equisetum arvense* are commonly present in the understory in low abundance. Feathermosses such as *Hylocomium splendens*, *Pleurozium schreberii*, and *Rhytidium rugosum* are abundant and distinguish this type from the wet willow shrubland class. Lichens of the *Cladonia* genera are highly constant and present in low abundance.
+**Floristics Description:** This [level] is indicated and dominated by tall and low willow shrubs such as *Salix alaxensis*, *Salix richardsonii*, *Salix barclayii*, *Salix glauca*, and *Salix pulchra* and a dominance of feathermosses in the groundcover. *Vaccinium uliginosum* and *Betula* spp. are common associates in the upper canopy, but do not assume dominance. Highly constant dwarf shrubs in the lower stratum include *Empetrum nigrum*, *Vaccinium vitis-idaea*, and *Rhododendron tomentosum*. The herbaceous layer is sparse and species-poor, though *Calamagrostis canadensis*, *Chamaenerion angustifolium*, *Sanguisorba stipulata*, and *Equisetum arvense* are commonly present in the understory in low abundance. Feathermosses such as *Hylocomium splendens*, *Pleurozium schreberii*, and *Rhytidium rugosum* are abundant and distinguish this type from the wet willow shrubland class. Lichens of the *Cladonia* genera are highly constant and present in low abundance.
 
 [diagnostic_plot]
 
