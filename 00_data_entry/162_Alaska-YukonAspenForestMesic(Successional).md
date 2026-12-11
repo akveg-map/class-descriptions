@@ -6,7 +6,7 @@
 
 **Code:** 162
 
-**Concept:** This [level] encompasses an early successional and highly productive stage of mesic, deciduous forests indicated by canopies dominated by *Populus tremuloides* associated with warm, upland settings in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses an early successional and highly productive stage of mesic, deciduous forests indicated by canopies dominated by *Populus tremuloides* and associated with warm, upland settings in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open to closed canopy of broadleaf deciduous trees. Broadleaf deciduous low shrubs and dwarf ericaceous shrubs dominate the understory with scattered contributions of forbs, graminoids, and spore-bearing plants. Moss and lichen cover is moderate and varies with stand age. 
+**Structural Description:** This [level] is characterized by an open to closed canopy of broadleaf deciduous trees. Tall and low broadleaf deciduous shrubs and dwarf ericaceous shrubs dominate the understory with scattered contributions of forbs, graminoids, and spore-bearing plants. Moss and lichen cover is moderate and varies with stand age. 
 
 **Structural Class:** broadleaf forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by open to closed canopies of *Populus tremuloides*; *Betula neoalaskana*, *Populus balsamifera* ssp. *balsamifera* (boreal), and *Populus balsamifera* ssp. *trichocarpa* (sub-boreal) are common associates, but do not assume dominance. Spruce saplings may be present in older stands and signal the beginning of the transition to spruce woodlands. A high diversity of shrubs are present; highly constant species are *Salix bebbiana*, *Rosa acicularis*, *Viburnum edule*, *Linnaea borealis*, and *Shepherdia canadensis*. Ericaceous low and dwarf shrubs such as *Arctostaphylos uva-ursi* and *Vaccinium vitis-idaea* are common in the lower strata. Ruderal and pioneering forbs are important indicators of this type including *Calamagrostis canadensis*, *Calamagrostis purpurascens*, *Equisetum arvense*, *Chamerion angustifolium*, *Pulsatilla nuttalliana*, and *Galium boreale*. Where present, mosses grow at the bases of tree trunks and in scattered patches on the forest floor, *Polytrichum* spp. and *Ceratodon purpureus* are most common and indicative of this class.
+**Floristics Description:** This [level] is indicated and dominated by open to closed canopies of *Populus tremuloides*; *Betula neoalaskana*, *Populus balsamifera* ssp. *balsamifera* (boreal), and *Populus balsamifera* ssp. *trichocarpa* (sub-boreal) are common associates but do not assume dominance. Spruce saplings may be present in older stands and signal the beginning of the transition to spruce woodlands. A diversity of shrubs are present; highly constant species are *Salix bebbiana*, *Rosa acicularis*, *Viburnum edule*, *Linnaea borealis*, and *Shepherdia canadensis*. Ericaceous low and dwarf shrubs such as *Arctostaphylos uva-ursi* and *Vaccinium vitis-idaea* are common in the lower strata. Ruderal herbs such as *Calamagrostis canadensis*, *Calamagrostis purpurascens*, *Equisetum arvense*, *Chamerion angustifolium*, *Pulsatilla nuttalliana*, and *Galium boreale* are important indicators of the type. Where present, mosses grow at the bases of tree trunks and in scattered patches on the forest floor, *Polytrichum* spp. and *Ceratodon purpureus* are characteristic.
 
 [diagnostic_plot]
 
@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** This class represents a seral type, which following fire, develops to white or mixed spruce woodlands and forests. This type is distinct from the Aspen Steppe-Bluff class, which is stable and self-perpetuating. Stands in Aspen Steppe-bluff map class occur on warmer, drier, and more exposed south-facing slopes and windswept bluffs, which are unsuitable for the encroachment of coniferous forests. Large-scale disturbances include wildfires, mass wasting, and insect infestations. Regional fire cycles enable rapid-growing deciduous trees to dominate the landscape and favor exposed mineral soils that remain after fire. Summer lightning strikes are responsible for the ignition of most fires in boreal forest communities in Alaska. During extreme drought all components of the forest canopy become highly flammable and burn readily. Mass wasting events in this class are most associated with landslides.
+**Dynamics Description:** This class represents a mid-seral type, which develops following fire and is seral to white or mixed spruce woodlands and forests. Large-scale disturbances include wildland fire, mass wasting, and insect infestations. Summer lightning strikes are responsible for the ignition of most fires in boreal Alaska. During extreme drought all components of the forest canopy become highly flammable and burn readily. Fire promotes the establishment of decidious forests as these speices are fast growing and favor the mineral soils exposed after severe burns. Mass wasting events in this class are most associated with landslides. This type is distinct from the Aspen Steppe-Bluff class, which is stable and self-perpetuating. Stands in Aspen Steppe-bluff map class occur on warmer, drier, and more exposed south-facing slopes and windswept bluffs, which are unsuitable for the encroachment of coniferous forests. 
 
 ## Range
 
