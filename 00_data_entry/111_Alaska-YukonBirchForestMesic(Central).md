@@ -27,7 +27,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open to closed canopy of broad-leaved deciduous trees and tall and low shrubs. Ground cover is dominated by litter and mosses, whereas lichen cover is sparse. Herbaceous species such as forbs, graminoids, and spore-bearing plants are scattered and contribute little to the understory cover. 
+**Structural Description:** This [level] is characterized by an open to closed canopy of broadleaf deciduous trees and tall and low shrubs. Ground cover is dominated by litter and mosses, whereas lichen cover is sparse. Herbaceous species such as forbs, graminoids, and spore-bearing plants are scattered and contribute little to the understory cover. 
 
 **Structural Class:** broadleaf forest
 
