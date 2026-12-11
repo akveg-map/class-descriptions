@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** This class represents a mid-seral type, which develops following fire and is seral to white or mixed spruce woodlands and forests. Large-scale disturbances include wildland fire, mass wasting, and insect infestations. Summer lightning strikes are responsible for the ignition of most fires in boreal Alaska. During extreme drought all components of the forest canopy become highly flammable and burn readily. Fire promotes the establishment of decidious forests as these speices are fast growing and favor the mineral soils exposed after severe burns. Mass wasting events in this class are most associated with landslides. This type is distinct from the Aspen Steppe-Bluff class, which is stable and self-perpetuating. Stands in Aspen Steppe-bluff map class occur on warmer, drier, and more exposed south-facing slopes and windswept bluffs, which are unsuitable for the encroachment of coniferous forests. 
+**Dynamics Description:** This class represents a mid-seral type, which develops following fire and is seral to white or mixed spruce woodlands and forests. Large-scale disturbances include wildland fire, mass wasting, and insect infestations. Summer lightning strikes are responsible for the ignition of most fires in boreal Alaska. During extreme drought all components of the forest canopy become highly flammable and burn readily. Fire promotes the establishment of decidious forests as these speices are fast growing and favor the mineral soils exposed after severe burns. Mass wasting events in this class are most associated with landslides. *Populus tremuloides* is most affected by aspen running canker (*Neodothiora populina*) and aspen leaf miner (*Phyllocnistis populiella*).
 
 ## Range
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type occurs on low-lying, flat landforms and is commonly associated with glacial till, loess or residual materials. Soils are acidic to circum-neutral loamy silts or sands that are well- to excessively well drained and overlain by a thin organic horizon. Depending on burn intensity, exposed mineral soils lacking surface organics may be present. Permafrost is commonly present in central boreal region and typically absent or present below 1 m in the southern, sub-boreal transition zone.
+**Environment Description**: This upland type occurs on low-elevation, flat landforms and is commonly associated with glacial till, loess, or residual materials. Soils are acidic to circum-neutral loamy silts or sands that are well- to excessively well drained. Depending on burn intensity, surface orgainics may be thin or absent. While permafrost ranges from discontinous in the central boreal region and isolated in the southern, sub-boreal region, it is either deep or absent in this type.
 
 **Physiography:** [physiography_text]
 
