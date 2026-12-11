@@ -6,7 +6,7 @@
 
 **Code:** 203
 
-**Concept:** This [level] encompasses forested bogs indicated by scattered, stunted *Picea mariana*, tussock-forming hydrophytic sedges, and *Sphagnum* mosses associated with lowland topographies in the boreal and sub-boreal regions of interior Alaska and Yukon
+**Concept:** This [level] encompasses forested bogs indicated by scattered, stunted *Picea mariana*, tussock-forming hydrophytic sedges, and *Sphagnum* mosses associated with lowland topographies in the boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** S:\Ecology\Alaska_NVC\Alliance Review 2026\Boreal Map Class Descriptions\MapClassPhotos_Boreal\G360\G360_004.jpg, S:\Ecology\Alaska_NVC\Alliance Review 2026\Boreal Map Class Descriptions\MapClassPhotos_Boreal\G360\G360_008.HEIC
 
@@ -60,7 +60,7 @@ Mean fire return intervals are longer for wet and boggy black spruce communities
 
 ## Range
 
-**Range Description:** Occurring on lowland settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowland settings throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territory.
 
 **Rarity on Landscape:** Common
 
