@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse to open cover of coniferous trees. The understory is dominated by non-tussock-forming hydrophytic sedges and ericaceous dwarf shrubs. Moss cover is high and dominates the ground cover.
+**Structural Description:** This [level] is characterized by a sparse to open cover of coniferous trees. The understory is dominated by non-tussock-forming hydrophytic sedges and ericaceous dwarf shrubs. Moss cover is high and dominates the groundcover with moderate contributions from lichens.
 
 **Structural Class:** dwarf needleleaf forest; bog meadow
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by a sparse to open coverage of dwarf *Picea mariana* with an understory dominated by hydrophytic sedges and *Sphagnum* mosses. *Larix laricina* and *Picea glauca* are common associates of the upper canopy. Low and dwarf ericaceous shrubs dominate the understory, highly constant species include *Rhododendron* spp., *Vaccinium* spp., *Chamaedaphne calyculata*, *Oxycoccus microcarpus*, and *Andromeda polifolia*. Broad-leaved deciduous shrubs such as *Betula nana*, *Myrica gale*, *Salix myrtillifolia*, *Salix pulchra*, *Salix fuscescens*, and *Dasiphora fruticosa* are less common and when present, grow in stunted or dwarf forms. Hydrophytic, non-tussock forming sedges such as *Carex pluriflora*, *Carex rostrata*, *Carex aquatilis*, and *Eriophorum russeoleum* dominate the herbaceous layer with a few highly constant forbs. These include *Rubus chamaemorus*, *Equisetum* spp., *Drosera rotundifolia* and *Comarum palustre*. *Sphagnum* mosses are an important indicator of non-floodplain wetlands and are highly abundant, typically dominating the ground cover.
+**Floristics Description:** This [level] is indicated by a sparse to open coverage of dwarf *Picea mariana* with an understory dominated by hydrophytic sedges and *Sphagnum* mosses. *Larix laricina* and *Picea glauca* are common associates of the upper canopy. Low and dwarf ericaceous shrubs dominate the understory, highly constant species include *Rhododendron* spp., *Vaccinium* spp., *Chamaedaphne calyculata*, *Oxycoccus microcarpus*, and *Andromeda polifolia*. Broad-leaved deciduous shrubs such as *Betula nana*, *Myrica gale*, *Salix myrtillifolia*, *Salix pulchra*, *Salix fuscescens*, and *Dasiphora fruticosa* are less common and when present, grow in stunted or dwarf forms. Hydrophytic, non-tussock forming sedges such as *Carex pluriflora*, *Carex rostrata*, *Carex aquatilis*, and *Eriophorum russeoleum* dominate the herbaceous layer with a few highly constant forbs. These include *Rubus chamaemorus*, *Equisetum* spp., *Drosera rotundifolia* and *Comarum palustre*. *Sphagnum* mosses are an important indicator of non-floodplain wetlands and are highly abundant, typically dominating the groundcover. Lichens of the *Flavocetraria* and *Cladonia* genera are common in low abundance.
 
 [diagnostic_plot]
 
