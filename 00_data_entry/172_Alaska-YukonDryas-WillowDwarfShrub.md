@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized and dominated by broad-leaved, deciduous, dwarf shrubs. Bryophytes and lichens are common and abundant. Graminoids and forbs are common in low abundance. Tall statured woody vegetation is absent.
+**Structural Description:** This [level] is characterized and dominated by broadleaf, deciduous, dwarf shrubs. Bryophytes and lichens are common and abundant. Graminoids and forbs are common in low abundance. Tall statured woody vegetation is absent.
 
 **Structural Class:** dwarf shrub
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type occurs on mountain hill slopes, side slopes, summits and ridges in alpine and subalpine settings. It develops over excessively to well-drained mineral soils sometimes overlain by a thin organic horizon. Parent materials consist of hillside colluvium, weathered bedrock, talus, young moraine, solifluction and glacial till deposits.  Soil pH ranges from acidic to circumneutral and conductivity is low.  Permafrost is discontinuous in the Southern and Central boreal and continuous in the Northern boreal regions, though typically absent at higher elevations and where soils are excessively well drained.
+**Environment Description**: This type occurs on mountain hill slopes, side slopes, summits and ridges in alpine and subalpine settings. It develops over excessively to well-drained mineral soils sometimes overlain by a thin organic horizon. Parent materials consist of hillside colluvium, weathered bedrock, talus, young moraine, solifluction and glacial till deposits.  Soil pH ranges from acidic to circumneutral and conductivity is low.  Permafrost is discontinuous in the southern and central boreal and continuous in the northern boreal regions, though typically absent at higher elevations and where soils are excessively well drained.
 
 **Physiography:** [physiography_text]
 
