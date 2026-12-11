@@ -64,7 +64,8 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type is associated with river bluffs fronting large braided systems in the boreal and the south-facing slopes and summits of pingos in the Arctic. Steppe vegetation develops on steep slopes, oriented to the south at relatively low elevations. Soils are well-drained, silty loams to loams with low organic matter content. Permafrost is typically absent due to warm soil temperatures in the summer and poor insulation in the winter. Soil pH ranges from circumneutral to alkaline and is often elevated by input of carbonate-rich calcium loess. Moisture of steppe soils is strongly limited by exposure to wind, low accumulation and residence of snow, drainage across steep slopes, and high soil evaporation and transpiration caused by the slopes’ direct orientation to the low-angled sun.
+**Environment Description**: This type develops on steep slopes, oriented to the south, and located at relatively low elevations; in the boreal, steppe is often associated with river bluffs fronting large braided systems. Soils are excessively drained loams with variable contribution of slit and low organic matter content. The capacity of steppe systems to retain moisture is strongly reduced by exposure to wind, low accumulation and residence of snow, drainage across steep slopes, and high evapotranspiration caused by the slopes’ direct orientation to the low-angled sun. Soil pH ranges from circumneutral to alkaline and is often elevated by input of calcium carbonate-rich loess. Permafrost is absent due to warm soil temperatures in the summer and poor insulation in the winter.
+
 
 **Physiography:** [physiography_text]
 
