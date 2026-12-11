@@ -6,7 +6,7 @@
 
 **Code:** 244
 
-**Concept:** This [level] encompasses recently burned, wet low shrublands indicated by *Betula* and *Salix* species associated with a variety of topographies in the boreal and sub-boreal regions of Alaska and Yukon.
+**Concept:** This [level] encompasses recently burned, wet low shrublands indicated by *Betula* and *Salix* species. The type is associated with a variety of topographies in the boreal and sub-boreal regions of Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by low, broadleaf deciduous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs, graminoids, and mosses. Trees and lichens are absent.
+**Structural Description:** This [level] is characterized by low, broadleaf deciduous shrubs. The herbaceous understory is comprised of a sparse assemblage of forbs, graminoids, and mosses. As a post-fire type, charred standing dead and downed wood is common. Live trees and lichens are absent.
 
 **Structural Class:** low shrub
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by the dominance of *Betula glandulosa*, *Betula nana*,*Salix pulchra*, *Salix barclayii*, *Salix bebbiana*, *Salix pseudomonticola* occurring in recently burned areas. Charred snags are common. Floristic assemblages are similar to the Birch-Willow Wet shrubland class, though less diverse and often dominated by just a few species. Highly constant species in the herbaceous layer include *Calamagrostis canadensis*, *Carex aquatilis*, *Carex biglowii*, and *Eriophorum vaginatum* and sites often support the development of tussocks. Moss cover ranges from low to high and *Hylocomium splendens*, *Pleurozium schreberi*, and *Sphagnum* species are commonly dominant.
+**Floristics Description:** This [level] is indicated by the dominance of *Betula glandulosa*, *Betula nana*,*Salix pulchra*, *Salix barclayii*, *Salix bebbiana*, *Salix pseudomonticola* occurring in recently burned areas. Floristic assemblages are similar to the Birch-Willow Wet shrubland class, although it is less diverse and often dominated by just a few species. Highly constant species in the herbaceous layer include *Calamagrostis canadensis*, *Carex aquatilis*, *Carex biglowii*, and the tussock-forming sedge, *Eriophorum vaginatum*. The mosses *Hylocomium splendens*, *Pleurozium schreberi*, and *Sphagnum* species are constant at low to moderate cover.
 
 [diagnostic_plot]
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type occurs on flat or sloped landforms that are poorly to moderately well drained. This includes hillside colluvium, abandoned meander overbank deposits, older moraine, and fens that receive abundant hydrologic input from a shallow water table and direct precipitation. Soils are circumneutral to acidic and commonly consist of a rich organic horizon over loamy soils that are underlain by permafrost. In riparian settings however, permafrost is less common and organic horizons are thinner.
+**Environment Description**: This type occurs on flat or sloped landforms that are poorly to moderately well drained. This includes hillside colluvium, abandoned meander overbank deposits, older moraine, and fens that receive abundant hydrologic input from a shallow water table and direct precipitation. Soils are circumneutral to acidic and commonly consist of a rich organic horizon over loamy soils. Except for in riparian settings, permafrost is ice rich and shallow.
 
 **Physiography:** [physiography_text]
 
