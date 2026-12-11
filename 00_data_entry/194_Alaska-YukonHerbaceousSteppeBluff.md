@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by combinations of the grasses *Calamagrostis purpurascens*, *Bromus pumpellianus*, *Pseudoroegneria spicata*, *Festuca altaica*, and *Poa glauca*; and the forbs *Artemisia arctica*, *Artemisia alaskana*, *Bupleurum americanum*, and *Saxifraga tricuspidata*. Woodland associations co-dominated by Populus tremuloides and Picea glauca may occur peripherally. Vascular plant cover is often sparse with bare soil, biotic soil crust, or lichen occupying the interstices. Foliose lichens are represented by species in the *Dermatocarpon*, *Diploschistes*, *Endocarpon*, *Fulgensia*, *Psora*, *Toninia*, and *Xanthoparmelia* genera. Dry site mosses such as *Rhytidium rugosum* and *Tortula ruralis* may co-occur.  Predominance of cyanobacteria in the *Collema* genus suggests that biotic soil crusts make important contributions to the nitrogen budget of steppe ecosystems. Steppe bluffs support a disproportionately high diversity and abundance of rare plant taxa including critically imperiled *Botrychium campestre* var. *lineare*, *Cryptantha shackletteana*, *Orobanche fasciculata*, and *Townsendia hookeri*.
+**Floristics Description:** This [level] is indicated by combinations of the grasses *Calamagrostis purpurascens*, *Bromus pumpellianus*, *Pseudoroegneria spicata*, *Festuca altaica*, and *Poa glauca*; and the forbs *Artemisia arctica*, *Artemisia alaskana*, *Bupleurum americanum*, and *Saxifraga tricuspidata*. Woodland associations co-dominated by *Populus tremuloides* and *Picea glauca* may occur peripherally. Vascular plant cover is often sparse with bare soil, biotic soil crust, or lichen occupying the interstices. Foliose lichens are represented by species in the *Dermatocarpon*, *Diploschistes*, *Endocarpon*, *Fulgensia*, *Psora*, *Toninia*, and *Xanthoparmelia* genera. Dry site mosses such as *Rhytidium rugosum* and *Tortula ruralis* may co-occur.  Predominance of cyanobacteria in the *Collema* genus suggests that biotic soil crusts make important contributions to the nitrogen budget of steppe ecosystems. Steppe bluffs support a disproportionately high diversity and abundance of rare plant taxa including critically imperiled *Botrychium campestre* var. *lineare*, *Cryptantha shackletteana*, *Orobanche fasciculata*, and *Townsendia hookeri*.
 
 [diagnostic_plot]
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on warm, upland settings throughout the Central, Southern, and Northern boreal regions of interior Alaska and Yukon Territories.
+**Range Description:** Occurring on warm, upland settings throughout the central, southern, and northern boreal regions of interior Alaska and Yukon Territories.
 
 **Rarity on Landscape:** Rare
 
