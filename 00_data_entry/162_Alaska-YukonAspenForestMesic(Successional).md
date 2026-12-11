@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open to closed canopy of broad-leaved deciduous trees. Deciduous low and dwarf ericaceous shrubs dominate the understory with scattered contributions of forbs, graminoids, and spore-bearing plants. Moss and lichen cover is moderate and varies with stand age. 
+**Structural Description:** This [level] is characterized by an open to closed canopy of broadleaf deciduous trees. Broadleaf deciduous low shrubs and dwarf ericaceous shrubs dominate the understory with scattered contributions of forbs, graminoids, and spore-bearing plants. Moss and lichen cover is moderate and varies with stand age. 
 
 **Structural Class:** broadleaf forest
 
