@@ -60,7 +60,7 @@ The primary disturbance experienced by floodplain forest and woodlands is floodi
 
 ## Range
 
-**Range Description:** Occurring on active floodplains throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territories.
+**Range Description:** Occurring on active floodplains throughout the central, southern, and northern boreal regions of Alaska and the Yukon Territory.
 
 **Rarity on Landscape:** Uncommon
 
