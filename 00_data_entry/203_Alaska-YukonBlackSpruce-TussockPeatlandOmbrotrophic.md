@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse to open cover of coniferous trees. The understory is dominated by tussock-forming hydrophytic sedges and ericaceous dwarf shrubs. Moss cover is high and dominates the ground cover.
+**Structural Description:** This [level] is characterized by a sparse to open cover of coniferous trees. The understory is dominated by tussock-forming hydrophytic sedges and ericaceous dwarf shrubs. Moss cover is high and dominates the groundcover with moderate contributions from lichens.
 
 **Structural Class:** dwarf needleleaf forest; bog meadow
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by scattered dwarf *Picea mariana* trees; *Larix laricina* and/or *Picea glauca* may occasionally co-occur. The presence of the tussock-forming sedges *Eriophorum vaginatum* and *Carex biglowii*, along with other hydrophytic sedges such as *E. angustifolium* and *E. brachyantherum* are important indicators of this type. Highly constant low and dwarf shrubs include *Betula nana*, *Rhododendron tomentosum*, *Andromeda polifolia*, *Chamaedaphne calyculata*, *Empetrum nigrum*, *Vaccinium uliginosum*, and *Vaccinium vitis-idaea*. Forb cover is variable, frequent species include *Rubus chamaemorus*, *Drosera rotundifolia*, and *Bistorta vivipara*. *Sphagnum* mosses dominate ground cover and other wetland mosses such as, *Tomentypnum nitens*, *Aulacomnium palustre*, and *Rhytidium rugosum* are common associates. Lichens of the *Cladonia* and *Cetraria* genera are common and abundant on mesic, micro highs.
+**Floristics Description:** This [level] is indicated by scattered dwarf *Picea mariana* trees; *Larix laricina* and/or *Picea glauca* may occasionally co-occur. The presence of the tussock-forming sedges *Eriophorum vaginatum* and *Carex biglowii*, along with other hydrophytic sedges such as *E. angustifolium* and *E. brachyantherum* are important indicators of this type. Highly constant low and dwarf shrubs include *Betula nana*, *Rhododendron tomentosum*, *Andromeda polifolia*, *Chamaedaphne calyculata*, *Empetrum nigrum*, *Vaccinium uliginosum*, and *Vaccinium vitis-idaea*. Forb cover is variable, frequent species include *Rubus chamaemorus*, *Drosera rotundifolia*, and *Bistorta vivipara*. *Sphagnum* mosses dominate groundcover and other wetland mosses such as, *Tomentypnum nitens*, *Aulacomnium palustre*, and *Rhytidium rugosum* are common associates. Lichens of the *Cladonia* and *Cetraria* genera are common and abundant on mesic, micro highs.
 
 [diagnostic_plot]
 
