@@ -6,7 +6,7 @@
 
 **Code:** 152
 
-**Concept:** This [level] encompasses mesic woodlands indicated by canopies co-dominated by *Picea glauca* and *Picea mariana* and a lower strata of broad-leaved deciduous and ericaceous shrubs associated with upland and riverine settings in boreal and sub-boreal regions of interior Alaska and Yukon.
+**Concept:** This [level] encompasses mesic woodlands indicated by canopies co-dominated by *Picea glauca* and *Picea mariana* and a lower strata of broadleaf deciduous and ericaceous shrubs. The type is associated with upland and riverine settings in boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse or open canopy of coniferous trees, a low to dwarf shrub understory, and lower strata comprised of spore-bearing plants, forbs, mosses and lichens. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted. Contributions from graminoids are variable but typically do not assume dominance.
+**Structural Description:** This [level] is characterized by a sparse to open canopy of coniferous trees, a low to dwarf shrub understory, and lower strata comprised of spore-bearing plants, forbs, mosses, and lichens. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted. Contributions from graminoids are variable but typically do not assume dominance.
 
 **Structural Class:** needleleaf forest
 
