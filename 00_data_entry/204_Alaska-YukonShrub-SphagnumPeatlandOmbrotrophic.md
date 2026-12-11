@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by hydrophytic shrubs, sedges and mosses in the *Sphagnum* genus. Highly constant shrubs in the upper strata include *Betula nana*, *Salix pulchra*, *Salix barclayii*, *Salix myrtillifolia*, *Myrica gale*, *Vaccinium uliginosum*, and *Chamaedaphne calyculata*. Dwarf shrubs such as *Vaccinium vitis-idaea*, *Rhododendron tomentosum*, *Oxycoccus microcarpus*, *Empetrum nigrum*, and *Andromeda polifolia* dominate the lower strata. Hydrophytic sedges of the *Carex* and *Eriophorum* genera typically dominate the herbaceous layer with minor contributions from forbs such as *Rubus chamaemorus*, *Comarum palustre*, and *Drosera rotundifolia*.  *Sphagnum* mosses typically dominate the groundcover, but other bryophytes such as *Mylia anomala*, *Polytrichum strictum*, and *Aulacomnium palustre* are also characteristic of ombrotrophic peatlands. Lichens, such as those in the *Peltigera* and *Cladonia* genera may be present in low abundance on mesic microhighs
+**Floristics Description:** This [level] is indicated and dominated by hydrophytic shrubs, sedges and mosses in the *Sphagnum* genus. Highly constant shrubs in the upper strata include *Betula nana*, *Salix pulchra*, *Salix barclayii*, *Salix myrtillifolia*, *Myrica gale*, *Vaccinium uliginosum*, and *Chamaedaphne calyculata*. Dwarf shrubs such as *Vaccinium vitis-idaea*, *Rhododendron tomentosum*, *Oxycoccus microcarpus*, *Empetrum nigrum*, and *Andromeda polifolia* dominate the lower strata. Hydrophytic sedges of the *Carex* and *Eriophorum* genera typically dominate the herbaceous layer with minor contributions from forbs such as *Rubus chamaemorus*, *Comarum palustre*, and *Drosera rotundifolia*.  *Sphagnum* mosses typically dominate the groundcover, but other bryophytes such as *Mylia anomala*, *Polytrichum strictum*, and *Aulacomnium palustre* are also characteristic of ombrotrophic peatlands. Lichens, such as those in the *Peltigera* and *Cladonia* genera may be present in low abundance on mesic, micro highs.
 
 [diagnostic_plot]
 
@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring on lowland and riverine settings throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territories.
+**Range Description:** Occurring on lowland and riverine settings throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territory.
 
 **Rarity on Landscape:** Uncommon
 
