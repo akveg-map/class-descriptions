@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by an open or closed canopy of needleleaf coniferous trees interspersed with tall, broadleaved deciduous shrubs and ericaceous shrubs. Herbaceous species contribute little to the understory cover which is dominated by tall and low shrubs. Ground cover is dominated by feathermosses and fruticose lichens.
+**Structural Description:** This [level] is characterized by an open or closed canopy of needleleaf coniferous trees interspersed with tall, broadleaved deciduous shrubs and ericaceous shrubs. Herbaceous species contribute little to the understory cover which is dominated by tall and low shrubs. Groundcover is dominated by feathermosses and fruticose lichens.
 
 **Structural Class:** needleleaf forest
 
