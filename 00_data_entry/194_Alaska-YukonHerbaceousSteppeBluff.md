@@ -6,7 +6,7 @@
 
 **Code:** 194
 
-**Concept:** This [level] encompasses forbs and bunchgrasses indicated by the sagebrush *Artemisia frigida* and combinations of the bunch grasses *Calamagrostis purpurascens*, *Bromus pumpellianus*, and *Festuca altaica* establishing in well-drained mineral soils on south-facing, rocky slopes in the boreal and sub-boreal regions of Alaska and Yukon. 
+**Concept:** This [level] encompasses forbs and bunchgrasses indicated by the sagebrush *Artemisia frigida* and combinations of the bunch grasses *Calamagrostis purpurascens*, *Bromus pumpellianus*, and *Festuca altaica*. The type is associated with well drained mineral soils on south-facing, rocky slopes in the boreal and sub-boreal regions of Alaska and Yukon. 
 
 **Photos:** S:\Ecology\Alaska_NVC\Alliance Review 2026\Boreal Map Class Descriptions\MapClassPhotos_Boreal\G359\G359_001.JPG
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by forbs and graminoids. Trees are absent and shrubs are sparse to occasional. Mosses and lichens are present in low abundance. 
+**Structural Description:** This [level] is characterized by a sparse and discontinous growth forbs and graminoids with bare soil, biotic soil crust, lichen or dry site mosses occupying the interstices. Trees are absent and shrubs are occasional.
 
 **Structural Class:** forb meadow; grass meadow
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by combinations of the grasses *Calamagrostis purpurascens*, *Bromus pumpellianus*, *Pseudoroegneria spicata*, *Festuca altaica*, and *Poa glauca*; and the forbs *Artemisia arctica*, *Artemisia alaskana*, *Bupleurum americanum*, and *Saxifraga tricuspidata*. Woodland associations co-dominated by *Populus tremuloides* and *Picea glauca* may occur peripherally. Vascular plant cover is often sparse with bare soil, biotic soil crust, or lichen occupying the interstices. Foliose lichens are represented by species in the *Dermatocarpon*, *Diploschistes*, *Endocarpon*, *Fulgensia*, *Psora*, *Toninia*, and *Xanthoparmelia* genera. Dry site mosses such as *Rhytidium rugosum* and *Tortula ruralis* may co-occur.  Predominance of cyanobacteria in the *Collema* genus suggests that biotic soil crusts make important contributions to the nitrogen budget of steppe ecosystems. Steppe bluffs support a disproportionately high diversity and abundance of rare plant taxa including critically imperiled *Botrychium campestre* var. *lineare*, *Cryptantha shackletteana*, *Orobanche fasciculata*, and *Townsendia hookeri*.
+**Floristics Description:** This [level] is indicated by combinations of the grasses *Calamagrostis purpurascens*, *Bromus pumpellianus*, *Pseudoroegneria spicata*, *Festuca altaica*, and *Poa glauca*; and the forbs *Artemisia arctica*, *Artemisia alaskana*, *Bupleurum americanum*, and *Saxifraga tricuspidata*. Woodland associations co-dominated by *Populus tremuloides* and *Picea glauca* may occur peripherally. Foliose lichens are represented by species in the *Dermatocarpon*, *Diploschistes*, *Endocarpon*, *Fulgensia*, *Psora*, *Toninia*, and *Xanthoparmelia* genera. Dry site mosses such as *Rhytidium rugosum* and *Tortula ruralis* may co-occur.  Predominance of cyanobacteria in the *Collema* genus suggests that biotic soil crusts make important contributions to the nitrogen budget of steppe ecosystems. Steppe bluffs support a disproportionately high diversity and abundance of rare plant taxa including critically imperiled *Botrychium campestre* var. *lineare*, *Cryptantha shackletteana*, *Orobanche fasciculata*, and *Townsendia hookeri*.
 
 [diagnostic_plot]
 
@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** Large-scale disturbances affecting steppe bluffs include fire and mass wasting; smaller-scale disturbances include burrowing or grazing by rodents and ungulates. Fire and landslides are thought to favor development of this type by removing competitive forest taxa and exposing mineral soil for colonization by seedlings, thereby altering the competitive balance in favor of faster growing, more readily dispersed plants. Steppe associations depend on disturbance to persist and are thought to be seral to *Populus tremuloides* woodlands. Where there is sufficient moisture, *Betula neoalaskana* and *Picea glauca* are able to colonize the *Populus tremuloides* woodland with a dry *Picea glauca* forest eventually establishing. Following fire, *Populus tremuloides* woodlands may revert to steppe associations. As one of the warmest and driest microclimates in the boreal and Arctic, this type is susceptible to invasion by nonnative ruderal species introduced from more temperate climates.
+**Dynamics Description:** Large-scale disturbances affecting steppe bluffs include wildland fire and mass wasting; burrowing or grazing by rodents and ungulates may create smaller-scale disturbances. Fire and landslides are thought to favor development of this type by removing competitive forest taxa and exposing mineral soil for colonization by seedlings, thereby altering the competitive balance in favor of faster growing, more readily dispersed plants. Steppe associations are thought to be seral to *Populus tremuloides* woodlands. As one of the warmest and driest microclimates in the boreal, this type is susceptible to invasion by nonnative ruderal species introduced from more temperate climates.
 
 ## Range
 
