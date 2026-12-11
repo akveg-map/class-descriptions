@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** This is a late-successional type where the development of vegetation is controlled by the climatic factors of cold winter temperatures and intense summer solar radiation and may be reset by site factors such as exposure to desiccating winds, avalanche, and colluvial processes. The boreal alpine zone is generally vegetated from ~1,000-2,000 m and becomes partially vegetated or barren above 2,000 m, though elevational limits increase with more growth degree days in lower latitudinal settings.
+**Dynamics Description:** This is a late-successional type where the development of vegetation is controlled by the climatic factors of cold winter temperatures and intense summer solar radiation and may be reset by site factors such as exposure to desiccating winds, avalanche, and colluvial processes.
 
 ## Range
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type develops in sites that are too unstable or exposed to support continuous vegetation. Typical settings include bedrock outcrops, cliffs, talus fields, and rocky high-elevation summits, ridges, and side slopes.  Here, soils are patchy, excessively drained, and characterized by low fertility and productivity. Parent materials consist of hillside colluvium, weathered bedrock, talus, young moraine, solifluction and glacial till deposits.  Depending on parent material, soils may be circumneutral or acidic. Thin organics may accumulate over coarse mineral substrates in protected pockets of otherwise exposed, high-elevation sites. While a permafrost thermal regime is typically absent.
+**Environment Description**: This type develops in sites that are too unstable or exposed to support continuous vegetation. Typical settings include bedrock outcrops, cliffs, talus fields, and rocky high-elevation summits, ridges, and side slopes. The boreal alpine zone is generally vegetated from ~1,000-2,000 m and becomes partially vegetated or barren above 2,000 m, though elevational limits increase with more growing degree days in lower latitudinal settings. Here, soils are patchy, excessively drained, and characterized by low fertility and productivity. Parent materials consist of hillside colluvium, weathered bedrock, talus, young moraine, solifluction and glacial till deposits.  Depending on parent material, soils may be circumneutral or acidic. Thin organics may accumulate in protected pockets. While a permafrost thermal regime is is present, excessive drainage precludes the formation of interstisial ice.
 
 **Physiography:** [physiography_text]
 
