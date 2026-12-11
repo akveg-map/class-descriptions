@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse or open canopy of coniferous trees and broad-leaved deciduous tall shrubs. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted. The understory is dominated by low to dwarf ericaceous shrubs. The herbaceous strata are sparse and comprised of graminoids, forbs, and spore-bearing plants. Ground cover is dominated by mosses and lichens.
+**Structural Description:** This [level] is characterized by a sparse or open canopy of coniferous trees and broad-leaved deciduous tall shrubs. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted. The understory is dominated by low to dwarf ericaceous shrubs. The herbaceous strata are sparse and comprised of graminoids, forbs, and spore-bearing plants. Groundcover is dominated by mosses and lichens.
 
 **Structural Class:** needleleaf forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated by sparse to open canopies of *Picea glauca* with dwarf- to low ericaceous shrubs, and feathermosses dominating the understory. *Alnus alnobetula* ssp. *fruticosa*, *Salix glauca*, *Salix pulchra*, *Betula glandulosa*, and *Betula nana* are highly constant in the upper canopy.  Ericaceous low and dwarf shrubs such as *Vaccinium uliginosum*, *Vaccinium vitis-idaea*, *Rhododendron* spp., and *Empetrum nigrum* dominate the lower stratum. Exposed subalpine and montane stands may have an abundance of *Dryas* spp. and *Cladonia* lichens dominating the ground cover. The herbaceous layer is sparse and species-poor, *Calamagrostis canadensis*, *Equisetum arvense*, *Geocaulon lividum*, and *Hedysarum americanum* and are most commonly present in low abundance. Ground cover is dominated by feathermosses such as *Hylocomium splendens* and *Pleurozium schreberii* and lichens of the *Cladonia*, *Stereocaulon*, and *Flavocetraria* genera. Wetter sites may have a low to moderate coverage of *Sphagnum* and *Aulacomnium* species with sparse to low contributions from lichens.
+**Floristics Description:** This [level] is indicated by sparse to open canopies of *Picea glauca* with dwarf- to low ericaceous shrubs, and feathermosses dominating the understory. *Alnus alnobetula* ssp. *fruticosa*, *Salix glauca*, *Salix pulchra*, *Betula glandulosa*, and *Betula nana* are highly constant in the upper canopy.  Ericaceous low and dwarf shrubs such as *Vaccinium uliginosum*, *Vaccinium vitis-idaea*, *Rhododendron* spp., and *Empetrum nigrum* dominate the lower stratum. Exposed subalpine and montane stands may have an abundance of *Dryas* spp. and *Cladonia* lichens dominating the ground cover. The herbaceous layer is sparse and species-poor, *Calamagrostis canadensis*, *Equisetum arvense*, *Geocaulon lividum*, and *Hedysarum americanum* and are most commonly present in low abundance. Groundcover is dominated by feathermosses such as *Hylocomium splendens* and *Pleurozium schreberii* and lichens of the *Cladonia*, *Stereocaulon*, and *Flavocetraria* genera. Wetter sites may have a low to moderate coverage of *Sphagnum* and *Aulacomnium* species with sparse to low contributions from lichens.
 
 [diagnostic_plot]
 
