@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse or open canopy of coniferous trees and broad-leaved deciduous tall shrubs. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted. The understory is dominated by low to dwarf ericaceous shrubs. The herbaceous strata are sparse and comprised of graminoids, forbs, and spore-bearing plants. Groundcover is dominated by mosses and lichens.
+**Structural Description:** This [level] is characterized by a sparse canopy of needleleaf coniferous trees and broadleaf deciduous tall shrubs. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted. The understory is dominated by low to dwarf ericaceous shrubs. The herbaceous strata are sparse and comprised of graminoids, forbs, and spore-bearing plants. Groundcover is dominated by mosses and lichens.
 
 **Structural Class:** needleleaf forest
 
