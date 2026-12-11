@@ -54,7 +54,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** Large-scale disturbances affecting steppe bluffs include wildland fire and mass wasting; burrowing or grazing by rodents and ungulates may create smaller-scale disturbances. Fire and landslides are thought to favor development of this type by removing competitive forest taxa and exposing mineral soil for colonization by seedlings, thereby altering the competitive balance in favor of faster growing, more readily dispersed plants. Steppe associations are thought to be seral to *Populus tremuloides* woodlands. As one of the warmest and driest microclimates in the boreal, this type is susceptible to invasion by nonnative ruderal species introduced from more temperate climates.
+**Dynamics Description:** Large-scale disturbances affecting steppe bluffs include wildland fire and mass wasting; burrowing or grazing by rodents and ungulates causes smaller-scale disturbances. Fire and landslides are thought to favor development of this type by removing competitive forest taxa and exposing mineral soil for colonization by seedlings, thereby altering the competitive balance in favor of faster growing, more readily dispersed plants. In the absence of disturbance, shrubs such as *Juniperus communis* and *Shepherdia canadensis* and *Populus tremuloides* saplings able to colonize, eventually developing to a dry *Populus tremuloides* woodland. As one of the warmest and driest microclimates in the boreal, this type is susceptible to invasion by nonnative ruderal species introduced from more temperate climates.
 
 ## Range
 
