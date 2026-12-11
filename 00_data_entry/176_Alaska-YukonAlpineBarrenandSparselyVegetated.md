@@ -6,7 +6,7 @@
 
 **Code:** 176
 
-**Concept:** This [level] encompasses barren to sparsely vegetated areas that are too unstable or exposed to support continuous vegetation associated with exposed, windswept settings in the boreal and sub-boreal regions of interior Alaska and Yukon.
+**Concept:** This [level] encompasses barren to sparsely vegetated areas that are too unstable or exposed to support continuous vegetation. the type is associated with exposed, windswept settings in the boreal and sub-boreal regions of interior Alaska and Yukon.
 
 **Photos:** *Enter a comma separated list of three to five representative photos. Use the photo file path or server url.*
 
@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse distribution of prostrate shrubs, cespitose graminoids, rosette or cushion-forming forbs, and nonvascular species. Crustose lichens are a common component of exposed, rocky sites, with the participation of dry-site mosses and fruticose lichens increasing with reduced exposure. Larger-stature shrubs are absent.
+**Structural Description:** This [level] is characterized by a sparse distribution of prostrate shrubs, cespitose graminoids, rosette or cushion-forming forbs, and nonvascular species. Crustose lichens are a common component of exposed, rocky sites, with the participation of dry-site mosses and fruticose lichens increasing with protection. Larger-stature shrubs are absent.
 
 **Structural Class:** barrens or partially vegetated
 
@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This type develops on alpine and subalpine sites that are too unstable or exposed to support continuous vegetation. Typical settings include bedrock outcrops, cliffs, talus fields and rocky high-elevation summits, ridges, and side slopes. Thin organics may accumulate over coarse mineral substrates in protected pockets of otherwise exposed, high-elevation sites. Here, soils are patchy, excessively drained, and characterized by low fertility and productivity. Parent materials consist of hillside colluvium, weathered bedrock, talus, young moraine, solifluction and glacial till deposits.  Depending on parent material, soils may be circumneutral or acidic. Permafrost is typically absent.
+**Environment Description**: This type develops in sites that are too unstable or exposed to support continuous vegetation. Typical settings include bedrock outcrops, cliffs, talus fields, and rocky high-elevation summits, ridges, and side slopes.  Here, soils are patchy, excessively drained, and characterized by low fertility and productivity. Parent materials consist of hillside colluvium, weathered bedrock, talus, young moraine, solifluction and glacial till deposits.  Depending on parent material, soils may be circumneutral or acidic. Thin organics may accumulate over coarse mineral substrates in protected pockets of otherwise exposed, high-elevation sites. While a permafrost thermal regime is typically absent.
 
 **Physiography:** [physiography_text]
 
