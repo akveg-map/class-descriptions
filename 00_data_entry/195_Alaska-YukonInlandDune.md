@@ -64,7 +64,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Environment
 
-**Environment Description**: This upland type primarily occurs on relict sand sheets that were deposited during the late Pleistocene. Boreal dune systems, represented by the Nogahabara Dunes and the Great Kobuk and Little Kobuk Sand Dunes, support a diverse assemblage of aeolian landforms including: parabolic, transverse, longitudinal, and barchanoid dunes, along with sand sheets, blowouts, and precipitation ridges. Soils are excessively drained, well-sorted unconsolidated sands charcterized by low productivity and fertility. While a permafrost thermal regime may be present, excessive drainage precludes the formation of interstisal ice in active dune sands; ice-rich permafrost may be present at depth under older, stabilized sections.
+**Environment Description**: This upland type primarily occurs on relict sand sheets that were deposited during the late Pleistocene. Boreal dune systems, represented by the Nogahabara Dunes and the Great Kobuk and Little Kobuk Sand Dunes, support a diverse assemblage of aeolian landforms including: parabolic, transverse, longitudinal, and barchanoid dunes, along with sand sheets, blowouts, and precipitation ridges. Soils are excessively drained, well-sorted unconsolidated sands characterized by low productivity and fertility. While a permafrost thermal regime may be present, excessive drainage precludes the formation of interstitial ice in active dune sands; ice-rich permafrost may be present at depth under older, stabilized sections.
 
 **Physiography:** [physiography_text]
 
