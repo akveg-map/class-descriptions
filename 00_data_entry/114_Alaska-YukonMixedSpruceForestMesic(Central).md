@@ -58,7 +58,7 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Range
 
-**Range Description:** Occurring in upland and lowland settings throughout the central boreal region of Alaska and the Yukon Territories.
+**Range Description:** Occurring in upland and lowland settings throughout the central boreal region of Alaska and the Yukon Territory.
 
 **Rarity on Landscape:** Common
 
