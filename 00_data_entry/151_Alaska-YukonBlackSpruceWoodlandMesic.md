@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized by a sparse or open canopy of coniferous trees, a low- to dwarf shrub understory, and lower strata comprised of forbs, mosses and lichens. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted. Contributions from graminoids are variable with no single species assuming dominance.
+**Structural Description:** This [level] is characterized by a sparse to open canopy of needleleaf coniferous trees, a low to dwarf shrub understory, and lower strata comprised of lichens, mosses, and forbs. In areas of treeline expansion, trees are evenly distributed and display normal growth forms. In areas of treeline regression or at the limit of a species’ climatic tolerance, trees may be stunted or contorted.
 
 **Structural Class:** needleleaf forest
 
@@ -38,7 +38,7 @@ Figure 1. Plot of structural group proportions for [unit_name].
 
 ### Floristics
 
-**Floristics Description:** This [level] is indicated and dominated by an open canopy of *Picea mariana*, dwarf- to low ericaceous shrubs and *Cladonia* lichens. Moist sites are indicated by an understory dominated by *Salix pulchra*, *Betula nana* and dwarf ericaceous shrubs such as *Rhododendron tomentosum* ssp. *decumbens*, *Empetrum nigrum*, and *Vaccinium vitis-idaea*. Relatively drier, mesic sites are indicated by an understory dominated by *Betula glandulosa*, *Rhododendron groenlandicum*, and *Vaccinium uliginosum*. The herbaceous layer is sparse and scattered, common species include *Rubus chamaemorus*, *Carex bigelowii*, *Petasites frigidus*, *Eriophorum vaginatum*, and *Equisetum sylvaticum*. Groundcover of wetter sites is dominated by hydrophytic mosses such as *Sphagnum* spp. *Aulacomnium* spp., and *Tomentypnum nitens* while feathermosses (*Hylocomium splendens*, *Pleurozium schreberii*) dominate drier, mesic sites. Lichens of the *Cladonia* and *Flavocetraria* genera are common and abundant.
+**Floristics Description:** This [level] is indicated and dominated by *Picea mariana* and dwarf- to low ericaceous shrubs and *Cladonia* lichens. Moist sites are characterized by a shrub understory dominated by low *Salix pulchra* and *Betula nana*, and dwarf ericaceous shrubs such as *Rhododendron tomentosum* ssp. *decumbens, Empetrum nigrum*, and *Vaccinium vitis-idaea*. Relatively drier, mesic sites are characterized by a shrub understory dominated by low *Betula glandulosa, Rhododendron groenlandicum*, and *Vaccinium uliginosum*. The ground layer of wetter sites is dominated by hydrophytic mosses such as *Sphagnum* and *Aulacomnium* species, and *Tomentypnum nitens*, whereas feathermosses such as *Hylocomium splendens* and *Pleurozium schreberii* and lichens in the *Cladonia* and *Flavocetraria* genera are common and abundant in drier, mesic sites. For both moist and mesic sites, the herbaceous layer is sparse and scattered; common species include *Rubus chamaemorus, Carex bigelowii, Petasites frigidus, Eriophorum vaginatum*, and *Equisetum sylvaticum*. Contributions from graminoids are variable with no single species assuming dominance.
 
 [diagnostic_plot]
 
@@ -54,19 +54,17 @@ Figure 3. Plot of range from 25th percentile to 75th percentile and mean for ind
 
 ## Dynamics
 
-**Dynamics Description:** This type represents a mid- to late-seral stage of forest succession that takes place of deciduous forests and woodlands. In the absence of fire, this class is stable and self-perpetuating. Large-scale disturbances include fire, mass wasting and infestations by insect pests, particularly spruce bark beetles. Summer lightning strikes are responsible for the ignition of most fires in black spruce communities in Alaska. The scale and size of these fires have increased since the 1970s, likely due to regional warming and loss of permafrost associated with global climate change. Mass wasting events in this class are most associated with landslides, avalanches, and bank erosion on streams and rivers. Flowing water cuts into the base of bank slopes and eventually leads to loss of stability and the collapse of overlying materials and vegetation. Spruce bark beetles are a particular threat to spruce stands throughout interior Alaska. Beetle larvae feed on the phloem of spruce trees and can result in extensive tree mortality that in turn, fuel wildland fire.
-
-In boreal Alaska, woodlands generally occur at the climatic tolerance of tree species, regardless of whether the climate limitation is driven by an elevational, latitudinal, or longitudinal gradient. Treeline occurs at lower elevations at higher latitudes, as they approach the Arctic. Conversely, treeline occurs at higher elevations at lower latitudes.
+**Dynamics Description:** This type represents a mid to late stage of forest succession that replaces deciduous forests and woodlands. In the absence of wildland fire, this class is stable and self-perpetuating. Large-scale disturbances include fire, mass wasting, and infestations by insect pests, particularly spruce bark beetles. Summer lightning strikes are responsible for the ignition of most fires in interior Alaska. The severity and extent of these fires have increased since the 1970s, likely due to regional warming and the loss of permafrost associated with global climate change. Mass wasting events are most associated with landslides, avalanches, and bank erosion on streams and rivers. Flowing water cuts into the base of bank slopes and eventually leads to loss of stability and the collapse of overlying materials and vegetation. Spruce bark beetles (Dendroctonus rufipennis) are a particular threat to spruce stands throughout interior Alaska. Beetle larvae feed on the phloem of spruce trees and can result in extensive tree mortality that in turn, fuel wildland fire. In boreal Alaska, woodlands generally occur at the climatic tolerance of tree species, regardless of whether the climate limitation is driven by an elevational, latitudinal, or longitudinal gradient. Treeline occurs at lower elevations at higher latitudes, as they approach the Arctic. Conversely, treeline occurs at higher elevations at lower latitudes.
 
 ## Range
 
-**Range Description:** Occurring on upland and lowland settings throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territories.
+**Range Description:** Occurring throughout the central, southern, and northern boreal regions of interior Alaska and the Yukon Territories.
 
 **Rarity on Landscape:** Common
 
 ## Environment
 
-**Environment Description**: This type occurs on alluvial terraces, toeslopes, sideslopes, and rounded ridges in lowland settings. Soils are moderately well to poorly drained loamy silts, sands, and gravels overlain by a thin or moderately thick organic horizon derived from residual bedrock and hillside colluvium. Permafrost is discontinuous throughout most of the central and southern boreal regions, though continuous in the northern boreal region. At sites with moderate drainage, ice-rich permafrost may be present within the first meter, whereas permafrost may be deep or absent at sites with better drainage.
+**Environment Description**: This type occurs in both lowland settings such as alluvial terraces and toeslopes, as well as upland settings such as sideslopes and rounded ridges. Soils are moderately well to poorly drained loamy silts, sands, and gravels derived from residual bedrock or hillside colluvium. While surface organics are consistently present, their depth is variable. Permafrost is discontinuous throughout most of the central and southern boreal regions, though continuous in the northern boreal region. At sites with moderate drainage, ice-rich permafrost may be present within the first meter, whereas permafrost may be deep or absent at sites with comparatively better drainage.
 
 **Physiography:** [physiography_text]
 
