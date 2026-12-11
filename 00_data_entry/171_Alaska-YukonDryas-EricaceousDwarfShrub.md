@@ -24,7 +24,7 @@
 
 ### Structure
 
-**Structural Description:** This [level] is characterized and dominated by evergreen and broad-leaved, deciduous dwarf shrubs. Graminoids and forbs are scattered and occur in low abundance. Bryophytes and lichens are common and abundant. Tall statured woody vegetation is absent. 
+**Structural Description:** This [level] is characterized and dominated by evergreen and broadleaf, deciduous dwarf shrubs. Graminoids, forbs, and mosses are scattered and occur in low abundance. Crustose lichens are common and abundant. Tall statured woody vegetation is absent. 
 
 **Structural Class:** dwarf shrub
 
